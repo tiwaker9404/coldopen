@@ -58,6 +58,8 @@ const schema = z.object({
   CUSTOMS_API_KEY: z.string().optional(),
   CUSTOMS_URL: z.string().url().optional(),
   CUSTOMS_AGENT: z.string().optional(),
+  /** sign-in names (comma-separated) whose sent emails are copied to Customs, watch-only; nobody else's are */
+  CUSTOMS_WATCH_LOGINS: z.string().optional(),
   SLACK_BOT_TOKEN: z.string().optional(),
   SLACK_SIGNING_SECRET: z.string().optional(),
 

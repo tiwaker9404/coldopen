@@ -135,3 +135,53 @@ export async function reportContactWrite(
     // the write happened either way; Customs flags a cleared action that was never reported
   }
 }
+
+/* ------------------------------------------------------------ watch only: the sender's own emails */
+
+export interface WatchedSend {
+  filmId: string
+  to: { email?: string | undefined; name?: string | undefined } | null
+  company: string
+  domain: string | null
+  subject: string
+  body: string
+  /** what the film's research found, with where it's from: what the email's claims can rest on */
+  facts: { id: string; text: string; url?: string | undefined }[]
+}
+
+/**
+ * When the install's owner marks a film sent, a copy of its email goes to Customs, which rules on it in watch-only
+ * mode (the coldopen-send agent is in its `shadow` list): nothing waits on the answer, nothing is ever held or
+ * changed, and only the owner's own sends are copied (CUSTOMS_WATCH_LOGINS), never other people's.
+ * Customs files what it would have stopped, for its shadow report. Never throws.
+ */
+export function watchSend(cx: Customs, s: WatchedSend, f: FetchFn = fetch): void {
+  const action = {
+    id: `co${s.filmId.replace(/[^a-zA-Z0-9]/g, '').slice(-10)}`,
+    tool: 'send_email',
+    agent_id: `${cx.agent}-send`,
+    purpose: 'job_outreach',
+    idempotency_key: `coldopen-send:${s.filmId}`,
+    recipient: {
+      ...(s.to?.email ? { email: s.to.email } : {}),
+      ...(s.to?.name ? { name: s.to.name } : {}),
+      company: s.company,
+      ...(s.domain ? { company_domain: s.domain } : {}),
+    },
+    subject: s.subject,
+    body: s.body,
+    provenance: { to: 'user' },
+    evidence: s.facts.slice(0, 40).map((x) => ({
+      id: `fact-${x.id}`,
+      url: x.url ?? (s.domain ? `https://${s.domain}` : 'coldopen://film'),
+      kind: 'web',
+      text: x.text,
+    })),
+  }
+  void f(`${cx.url}/v1/inspect`, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${cx.key}`, 'content-type': 'application/json' },
+    body: JSON.stringify(action),
+    signal: AbortSignal.timeout(20_000),
+  }).catch(() => {})
+}

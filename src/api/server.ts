@@ -62,7 +62,7 @@ import type { Logger } from '../logger.ts'
 import { registerQueueGauges, registry, watchEventLoop } from '../metrics.ts'
 import { briefOf } from '../outreach/brief.ts'
 import { checkMessage, touchContext } from '../outreach/checks.ts'
-import { customsFrom } from '../outreach/customs.ts'
+import { customsFrom, watchSend } from '../outreach/customs.ts'
 import {
   checkHunterKey,
   domainOf,
@@ -1922,9 +1922,60 @@ export async function buildApi({
         update runs set outreach = ${next ? sql.json(next as never) : null}
         where id = ${req.params.id} returning *`
       void syncCrm(r!)
+      if (req.body.status === 'sent' && !prev?.sentAt) void watchOwnSend(r!, req.owner)
       return filmDto(r!, publicUrl)
     },
   )
+
+  /**
+   * The install owner's own sends, copied to Customs in watch-only mode (src/outreach/customs.ts): off unless
+   * CUSTOMS_API_KEY and CUSTOMS_WATCH_LOGINS are set, never blocks or changes anything, never anyone else's.
+   */
+  const watchLogins = new Set(
+    (cfg.CUSTOMS_WATCH_LOGINS ?? '')
+      .split(',')
+      .map((x) => x.trim().toLowerCase())
+      .filter(Boolean),
+  )
+  const watchOwnSend = async (run: FilmRow, owner: string): Promise<void> => {
+    try {
+      const cx = customsFrom(cfg)
+      if (!cx || !watchLogins.size || !run.output || !owner.startsWith('u:')) return
+      const [u] = await sql<
+        { login: string }[]
+      >`select login from users where id = ${owner.slice(2)}`
+      if (!u || !watchLogins.has(u.login.toLowerCase())) return
+      const m = addressed(
+        messagesFor(
+          run.output,
+          run.output.profile ?? run.input.profile,
+          filmDto(run, publicUrl).share!,
+          {
+            homework: homeworkOf(run),
+            opener: openerFor(run.id, presetOf(run)),
+            raised: raisedBySite(run.output.host),
+            now: new Date(run.createdAt).getTime(),
+          },
+        ),
+        run.recipient?.name,
+      )
+      watchSend(cx, {
+        filmId: run.id,
+        to: run.recipient ?? null,
+        company: run.output.company,
+        domain: domainOf(run.output.host ?? run.input.url),
+        subject: m.email.subject,
+        body: m.email.body,
+        facts: (run.output.facts ?? []).map((x) => ({
+          id: x.id,
+          text: x.text,
+          url: 'source' in x ? (x.source as { url?: string } | undefined)?.url : undefined,
+        })),
+      })
+    } catch {
+      // watching must never touch the send
+    }
+  }
 
   /* ---------------------------------------------------------------- sending */
   // keys are sealed with the server's secret; a private install without one uses its database URL
