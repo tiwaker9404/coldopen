@@ -2,6 +2,7 @@ import { createServer, type Server } from 'node:http'
 import type { AddressInfo } from 'node:net'
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { buildApi } from '../../src/api/server.ts'
+import { dayOf } from '../../src/autopilot/pick.ts'
 import type { Sql } from '../../src/db/index.ts'
 import { freshDb, log, profile, testConfig, tmp } from '../helpers/index.ts'
 
@@ -149,7 +150,7 @@ const finish = (id: string, site: string) => sql`
 
 const storeMade = (made: { id: string; site: string; company: string }[]) => sql`
   insert into autopilot_runs (owner, day, picked, made, skipped)
-  values ('team', current_date, '[]',
+  values ('team', ${dayOf(Date.now()).date}, '[]',
     ${sql.json(made.map((m) => ({ ...m, at: new Date().toISOString() })) as never)}, '[]')
   on conflict (owner, day) do update set made = excluded.made`
 
