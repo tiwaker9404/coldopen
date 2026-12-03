@@ -2,8 +2,9 @@
  * Deploys the share worker:  pnpm share:deploy
  *
  * Adds anything newer versions of coldopen expect to an existing share/wrangler.toml first
- * (the 10-minute keep-awake schedule, and R2 for videos when it's switched on), so an older
- * setup keeps working without re-running share:setup.
+ * (the daily cleanup schedule, and R2 for videos when it's switched on), so an older setup keeps
+ * working without re-running share:setup. An older 10-minute keep-awake schedule becomes the daily
+ * one: share pages are served from Cloudflare and never wait for the hosted app.
  */
 import { spawnSync } from 'node:child_process'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
@@ -16,13 +17,26 @@ if (!existsSync(toml)) {
   console.error('No share/wrangler.toml yet. Run `pnpm share:setup` first.')
   process.exit(1)
 }
+const DAILY = 'crons = ["0 4 * * *"]'
+const OLD_KEEP_AWAKE = 'crons = ["*/10 * * * *"]'
 const text = readFileSync(toml, 'utf8')
 if (!/^\[triggers\]/m.test(text)) {
   writeFileSync(
     toml,
-    `${text.trimEnd()}\n\n# every 10 minutes: visit the hosted app (APP_URL) so its free server doesn't fall asleep\n[triggers]\ncrons = ["*/10 * * * *"]\n`,
+    `${text.trimEnd()}\n\n# once a day at 04:00 UTC: delete expired files\n[triggers]\n${DAILY}\n`,
   )
-  console.log('Added the keep-awake schedule to share/wrangler.toml')
+  console.log('Added the daily cleanup schedule to share/wrangler.toml')
+} else if (text.includes(OLD_KEEP_AWAKE)) {
+  writeFileSync(
+    toml,
+    text
+      .replace(
+        /^# every 10 minutes: visit the hosted app.*$/m,
+        '# once a day at 04:00 UTC: delete expired files',
+      )
+      .replace(OLD_KEEP_AWAKE, DAILY),
+  )
+  console.log('share/wrangler.toml: the 10-minute keep-awake ping is now the daily cleanup only')
 }
 ensureR2(dir)
 // views recorded before button clicks were counted: add the column (once; already there is fine)

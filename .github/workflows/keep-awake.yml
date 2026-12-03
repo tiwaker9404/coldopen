@@ -1,5 +1,9 @@
 name: Keep awake
 
+# Disabled in the Actions tab since 2 Dec 2026: share links are served by the Cloudflare worker and
+# don't need the app awake, so the app sleeps between uses. Enable it again (Actions -> Keep awake ->
+# Enable workflow) if the first-visit wait or a late morning message gets in the way.
+#
 # Render's free plan sleeps the app after 15 idle minutes, and the next visitor waits ~50 seconds
 # for it to wake. A ping every 10 minutes keeps it ready; the free plan's 750 hours a month cover
 # one service running all month.

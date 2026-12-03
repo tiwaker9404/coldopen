@@ -12,6 +12,7 @@ binding = "VIEWS"
 database_name = "coldopen-views"
 database_id = "D1_DATABASE_ID"
 
-# every 10 minutes: visit the hosted app (APP_URL) so its free server doesn't fall asleep
+# once a day at 04:00 UTC: delete expired files. The share pages don't need the hosted app awake,
+# so it's left to sleep; set this to "*/10 * * * *" to have the worker ping APP_URL every 10 minutes too.
 [triggers]
-crons = ["*/10 * * * *"]
+crons = ["0 4 * * *"]

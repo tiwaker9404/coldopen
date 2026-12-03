@@ -668,8 +668,9 @@ export async function handle(req: Request, env: Env, ctx: Ctx): Promise<Response
 }
 
 /**
- * Every 10 minutes (the cron in wrangler.toml): visit the hosted app, so its free server never
- * falls asleep and the next visitor doesn't wait a minute for it to start.
+ * On every cron tick: visit the hosted app. The default schedule is once a day (04:00 UTC), so
+ * this no longer keeps it awake; a 10-minute cron in wrangler.toml would. Share pages never
+ * call the app, so a sleeping app doesn't slow them down.
  */
 async function keepAwake(env: Env): Promise<void> {
   if (!env.APP_URL) return
@@ -683,7 +684,7 @@ async function keepAwake(env: Env): Promise<void> {
 
 export default {
   fetch: handle,
-  /** every 10 minutes: keep the app awake; once a day (the 04:00 UTC tick): delete expired files */
+  /** each cron tick: visit the app; at the 04:00 UTC tick (the default, daily): delete expired files */
   scheduled: (event: { scheduledTime?: number }, env: Env, ctx: Ctx) => {
     ctx.waitUntil(keepAwake(env))
     const at = new Date(event.scheduledTime ?? Date.now())

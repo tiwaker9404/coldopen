@@ -7,8 +7,8 @@ name: Autopilot
 # a run that stops halfway carries on with the next call, and extra calls never make extra films.
 #
 # Once every pick is made (or tried), this workflow polls the morning digest every 3 minutes
-# too, until it's posted or there's nothing to post. keep-awake.yml pings the same endpoint
-# every 10 minutes as a backstop, but GitHub only runs that schedule about once an hour in
+# too, until it's posted or there's nothing to post. keep-awake.yml (disabled since 2 Dec 2026)
+# pinged the same endpoint every 10 minutes as a backstop, but GitHub only runs that schedule about once an hour in
 # practice, which would otherwise leave the morning message arriving up to an hour late.
 #
 # Needs the repository secret RENDER_DISPATCH_TOKEN: the same value as the app's.
