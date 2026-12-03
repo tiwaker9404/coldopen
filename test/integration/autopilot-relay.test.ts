@@ -2,6 +2,7 @@ import { createServer, type Server } from 'node:http'
 import type { AddressInfo } from 'node:net'
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { buildApi } from '../../src/api/server.ts'
+import { dayOf } from '../../src/autopilot/pick.ts'
 import type { Sql } from '../../src/db/index.ts'
 import { freshDb, log, profile, testConfig, tmp } from '../helpers/index.ts'
 
@@ -157,7 +158,7 @@ describe('the morning digest, with a share worker configured', () => {
       where id = ${id}`
     await sql`
       insert into autopilot_runs (owner, day, picked, made, skipped)
-      values ('team', current_date, '[]',
+      values ('team', ${dayOf(Date.now()).date}, '[]',
         ${sql.json([{ id, site: 'relay-ready.example', company: 'relay-ready', at: new Date().toISOString() }] as never)}, '[]')
       on conflict (owner, day) do update set made = excluded.made`
 
