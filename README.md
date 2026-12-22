@@ -249,6 +249,8 @@ The counter, "x of 10 this week", is the recruiter's playbook target (10 people 
 
 ## Autopilot
 
+_The hosted app's morning schedule is paused (December 2026), so this runs only when started by hand._
+
 Every weekday morning, Autopilot makes films for you while you're asleep. On the Profile page, a signed-in job seeker turns it on and chooses films a weekday (1 to 25; 20 a weekday is 100 a week, about LinkedIn's weekly limit on connection requests, so the rest go by email), which days, which profile, which format, and an optional Slack or Discord webhook. "See today's pick" shows the companies today's films are for: Network this week's list, scored from Autopilot's own profile, in its order, skipping any with no website or already filmed by Autopilot today, up to the day's number ([src/autopilot/pick.ts](src/autopilot/pick.ts)). Days are Pacific time.
 
 Every weekday from 5am Pacific, a GitHub Actions job ([autopilot.yml](.github/workflows/autopilot.yml)) calls the app every 3 minutes, and each call makes at most one film per person ([src/autopilot/run.ts](src/autopilot/run.ts)), so the model's free tier isn't asked for every film at once. The first call stores the day's pick, best first, and later calls work down that list, so the order holds if scoring changes during the morning and a run that stopped halfway carries on. Films go through the normal pipeline, daily limits and model chain; when every model is busy the built-in writer takes over, and each film records which writer wrote its script and messages and the tokens they took. A company you filmed by hand is never picked. Deleting the profile it uses turns it off, and the Profile page says so. `GET` and `PUT /v1/autopilot` and `GET /v1/autopilot/today` do the same.

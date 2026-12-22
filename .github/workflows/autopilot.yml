@@ -1,7 +1,12 @@
 name: Autopilot
 
-# Every weekday from 5am Pacific (13:00 UTC: 5am in winter, 6am in summer), makes today's
-# Autopilot films on the hosted app: one call every 3 minutes, and each call makes at most one
+# Manual only since 22 Dec 2026: Autopilot is off, and the weekday schedule only failed (the app
+# refused its token). To bring it back, make RENDER_DISPATCH_TOKEN match the app's, run this once
+# by hand, then restore the schedule (13:00 UTC on weekdays):
+#   schedule:
+#     - cron: "0 13 * * 1-5"
+#
+# Makes today's Autopilot films on the hosted app: one call every 3 minutes, and each call makes at most one
 # film per person, best company first, so the model's free tier (about 8k tokens a minute on
 # Groq) isn't asked for every film at once. The app keeps the day's pick and what it made, so
 # a run that stops halfway carries on with the next call, and extra calls never make extra films.
@@ -14,8 +19,6 @@ name: Autopilot
 # Needs the repository secret RENDER_DISPATCH_TOKEN: the same value as the app's.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 13 * * 1-5"
 
 permissions:
   contents: read
