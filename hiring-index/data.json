@@ -1,108 +1,120 @@
 {
- "asOf": "2026-12-28",
- "snapshots": 53,
+ "asOf": "2026-12-29",
+ "snapshots": 54,
  "totals": {
-  "companies": 459,
-  "open_roles": 16571,
-  "new_roles_30d": 4264,
-  "us_roles": 10910
+  "companies": 461,
+  "open_roles": 16565,
+  "new_roles_30d": 4324,
+  "us_roles": 10899
  },
  "families": [
   {
    "job_family": "Operations & other",
-   "open_roles": 3327,
-   "new_roles_30d": 984,
-   "companies": 337,
+   "open_roles": 3329,
+   "new_roles_30d": 998,
+   "companies": 338,
    "remote_pct": 24.1,
-   "visa_sponsor_pct": 29.5,
-   "roles_with_pay": 1459,
+   "visa_sponsor_pct": 29.3,
+   "roles_with_pay": 1456,
    "pay_p25": 130000.0,
    "pay_median": 187500.0,
    "pay_p75": 237500.0
   },
   {
    "job_family": "Software Engineering",
-   "open_roles": 2832,
-   "new_roles_30d": 562,
+   "open_roles": 2828,
+   "new_roles_30d": 566,
    "companies": 321,
-   "remote_pct": 19.8,
-   "visa_sponsor_pct": 31.7,
-   "roles_with_pay": 1219,
+   "remote_pct": 19.9,
+   "visa_sponsor_pct": 31.6,
+   "roles_with_pay": 1215,
    "pay_p25": 195000.0,
    "pay_median": 242000.0,
-   "pay_p75": 300000.0
+   "pay_p75": 301000.0
   },
   {
    "job_family": "Sales",
-   "open_roles": 1411,
-   "new_roles_30d": 315,
-   "companies": 257,
-   "remote_pct": 36.3,
-   "visa_sponsor_pct": 42.1,
-   "roles_with_pay": 517,
-   "pay_p25": 132500.0,
+   "open_roles": 1405,
+   "new_roles_30d": 320,
+   "companies": 256,
+   "remote_pct": 36.2,
+   "visa_sponsor_pct": 41.9,
+   "roles_with_pay": 513,
+   "pay_p25": 130000.0,
    "pay_median": 205000.0,
    "pay_p75": 294500.0
   },
   {
    "job_family": "AI & ML",
    "open_roles": 814,
-   "new_roles_30d": 146,
+   "new_roles_30d": 150,
    "companies": 176,
-   "remote_pct": 16.2,
+   "remote_pct": 16.3,
    "visa_sponsor_pct": 27.8,
-   "roles_with_pay": 338,
-   "pay_p25": 212125.0,
+   "roles_with_pay": 337,
+   "pay_p25": 212500.0,
    "pay_median": 250000.0,
    "pay_p75": 300000.0
   },
   {
    "job_family": "Marketing",
-   "open_roles": 514,
-   "new_roles_30d": 152,
+   "open_roles": 512,
+   "new_roles_30d": 154,
    "companies": 190,
-   "remote_pct": 21.2,
-   "visa_sponsor_pct": 32.5,
-   "roles_with_pay": 219,
+   "remote_pct": 21.3,
+   "visa_sponsor_pct": 32.4,
+   "roles_with_pay": 218,
    "pay_p25": 155000.0,
    "pay_median": 180000.0,
-   "pay_p75": 219500.0
+   "pay_p75": 219750.0
   },
   {
    "job_family": "Solutions & Sales Engineering",
-   "open_roles": 423,
+   "open_roles": 421,
    "new_roles_30d": 127,
-   "companies": 93,
-   "remote_pct": 42.6,
-   "visa_sponsor_pct": 64.5,
-   "roles_with_pay": 106,
+   "companies": 94,
+   "remote_pct": 42.5,
+   "visa_sponsor_pct": 64.4,
+   "roles_with_pay": 105,
    "pay_p25": 175000.0,
-   "pay_median": 200750.0,
-   "pay_p75": 239375.0
+   "pay_median": 200000.0,
+   "pay_p75": 240000.0
   },
   {
    "job_family": "Customer Success",
-   "open_roles": 311,
-   "new_roles_30d": 101,
-   "companies": 113,
-   "remote_pct": 30.2,
-   "visa_sponsor_pct": 33.8,
-   "roles_with_pay": 133,
+   "open_roles": 310,
+   "new_roles_30d": 104,
+   "companies": 112,
+   "remote_pct": 30.3,
+   "visa_sponsor_pct": 33.9,
+   "roles_with_pay": 130,
    "pay_p25": 125000.0,
-   "pay_median": 160000.0,
+   "pay_median": 161250.0,
    "pay_p75": 205000.0
   },
   {
    "job_family": "Product",
-   "open_roles": 283,
+   "open_roles": 282,
    "new_roles_30d": 64,
    "companies": 115,
-   "remote_pct": 31.4,
-   "visa_sponsor_pct": 39.9,
-   "roles_with_pay": 105,
-   "pay_p25": 200000.0,
-   "pay_median": 228000.0,
-   "pay_p75": 273600.0
+   "remote_pct": 30.9,
+   "visa_sponsor_pct": 39.7,
+   "roles_with_pay": 102,
+   "pay_p25": 196250.0,
+   "pay_median": 227400.0,
+   "pay_p75": 273200.0
+  },
+  {
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 240,
+   "new_roles_30d": 45,
+   "companies": 100,
+   "remote_pct": 14.6,
+   "visa_sponsor_pct": 43.8,
+   "roles_with_pay": 99,
+   "pay_p25": 192500.0,
+   "pay_median": 221500.0,
+   "pay_p75": 247500.0
   },
   {
    "job_family": "Design",
@@ -111,30 +123,18 @@
    "companies": 106,
    "remote_pct": 14.8,
    "visa_sponsor_pct": 30.4,
-   "roles_with_pay": 98,
-   "pay_p25": 192500.0,
-   "pay_median": 209400.0,
-   "pay_p75": 239625.0
-  },
-  {
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 237,
-   "new_roles_30d": 42,
-   "companies": 100,
-   "remote_pct": 14.8,
-   "visa_sponsor_pct": 43.0,
    "roles_with_pay": 99,
    "pay_p25": 192500.0,
-   "pay_median": 221500.0,
-   "pay_p75": 247500.0
+   "pay_median": 209400.0,
+   "pay_p75": 239250.0
   },
   {
    "job_family": "Data",
-   "open_roles": 160,
-   "new_roles_30d": 46,
-   "companies": 73,
-   "remote_pct": 28.1,
-   "visa_sponsor_pct": 35.0,
+   "open_roles": 158,
+   "new_roles_30d": 45,
+   "companies": 72,
+   "remote_pct": 27.8,
+   "visa_sponsor_pct": 34.2,
    "roles_with_pay": 67,
    "pay_p25": 194200.0,
    "pay_median": 225000.0,
@@ -142,37 +142,37 @@
   },
   {
    "job_family": "GTM Engineering & RevOps",
-   "open_roles": 80,
-   "new_roles_30d": 30,
-   "companies": 52,
-   "remote_pct": 27.5,
-   "visa_sponsor_pct": 28.8,
-   "roles_with_pay": 37,
-   "pay_p25": 152500.0,
-   "pay_median": 190000.0,
-   "pay_p75": 222500.0
+   "open_roles": 83,
+   "new_roles_30d": 31,
+   "companies": 55,
+   "remote_pct": 26.5,
+   "visa_sponsor_pct": 27.7,
+   "roles_with_pay": 38,
+   "pay_p25": 153750.0,
+   "pay_median": 187500.0,
+   "pay_p75": 219375.0
   }
  ],
  "weekly": [
   {
    "posted_week": "2026-10-05",
    "job_family": "AI & ML",
-   "roles": 27
+   "roles": 18
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Customer Success",
-   "roles": 8
+   "roles": 3
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Data",
-   "roles": 5
+   "roles": 4
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Design",
-   "roles": 4
+   "roles": 3
   },
   {
    "posted_week": "2026-10-05",
@@ -187,32 +187,32 @@
   {
    "posted_week": "2026-10-05",
    "job_family": "Marketing",
-   "roles": 13
+   "roles": 9
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Operations & other",
-   "roles": 111
+   "roles": 96
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Product",
-   "roles": 13
+   "roles": 11
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Sales",
-   "roles": 33
+   "roles": 25
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Software Engineering",
-   "roles": 77
+   "roles": 60
   },
   {
    "posted_week": "2026-10-05",
    "job_family": "Solutions & Sales Engineering",
-   "roles": 10
+   "roles": 8
   },
   {
    "posted_week": "2026-10-12",
@@ -307,7 +307,7 @@
   {
    "posted_week": "2026-10-19",
    "job_family": "Marketing",
-   "roles": 25
+   "roles": 24
   },
   {
    "posted_week": "2026-10-19",
@@ -322,12 +322,12 @@
   {
    "posted_week": "2026-10-19",
    "job_family": "Sales",
-   "roles": 67
+   "roles": 65
   },
   {
    "posted_week": "2026-10-19",
    "job_family": "Software Engineering",
-   "roles": 109
+   "roles": 108
   },
   {
    "posted_week": "2026-10-19",
@@ -382,12 +382,12 @@
   {
    "posted_week": "2026-10-26",
    "job_family": "Sales",
-   "roles": 71
+   "roles": 70
   },
   {
    "posted_week": "2026-10-26",
    "job_family": "Software Engineering",
-   "roles": 101
+   "roles": 100
   },
   {
    "posted_week": "2026-10-26",
@@ -402,7 +402,7 @@
   {
    "posted_week": "2026-11-02",
    "job_family": "Customer Success",
-   "roles": 29
+   "roles": 27
   },
   {
    "posted_week": "2026-11-02",
@@ -422,7 +422,7 @@
   {
    "posted_week": "2026-11-02",
    "job_family": "GTM Engineering & RevOps",
-   "roles": 4
+   "roles": 5
   },
   {
    "posted_week": "2026-11-02",
@@ -432,7 +432,7 @@
   {
    "posted_week": "2026-11-02",
    "job_family": "Operations & other",
-   "roles": 137
+   "roles": 135
   },
   {
    "posted_week": "2026-11-02",
@@ -442,17 +442,17 @@
   {
    "posted_week": "2026-11-02",
    "job_family": "Sales",
-   "roles": 68
+   "roles": 66
   },
   {
    "posted_week": "2026-11-02",
    "job_family": "Software Engineering",
-   "roles": 128
+   "roles": 127
   },
   {
    "posted_week": "2026-11-02",
    "job_family": "Solutions & Sales Engineering",
-   "roles": 18
+   "roles": 17
   },
   {
    "posted_week": "2026-11-09",
@@ -507,7 +507,7 @@
   {
    "posted_week": "2026-11-09",
    "job_family": "Software Engineering",
-   "roles": 132
+   "roles": 131
   },
   {
    "posted_week": "2026-11-09",
@@ -562,7 +562,7 @@
   {
    "posted_week": "2026-11-16",
    "job_family": "Sales",
-   "roles": 85
+   "roles": 83
   },
   {
    "posted_week": "2026-11-16",
@@ -572,7 +572,7 @@
   {
    "posted_week": "2026-11-16",
    "job_family": "Solutions & Sales Engineering",
-   "roles": 37
+   "roles": 36
   },
   {
    "posted_week": "2026-11-23",
@@ -607,7 +607,7 @@
   {
    "posted_week": "2026-11-23",
    "job_family": "Marketing",
-   "roles": 32
+   "roles": 31
   },
   {
    "posted_week": "2026-11-23",
@@ -627,7 +627,7 @@
   {
    "posted_week": "2026-11-23",
    "job_family": "Software Engineering",
-   "roles": 85
+   "roles": 83
   },
   {
    "posted_week": "2026-11-23",
@@ -637,12 +637,12 @@
   {
    "posted_week": "2026-11-30",
    "job_family": "AI & ML",
-   "roles": 25
+   "roles": 24
   },
   {
    "posted_week": "2026-11-30",
    "job_family": "Customer Success",
-   "roles": 25
+   "roles": 24
   },
   {
    "posted_week": "2026-11-30",
@@ -672,32 +672,32 @@
   {
    "posted_week": "2026-11-30",
    "job_family": "Operations & other",
-   "roles": 286
+   "roles": 284
   },
   {
    "posted_week": "2026-11-30",
    "job_family": "Product",
-   "roles": 25
+   "roles": 24
   },
   {
    "posted_week": "2026-11-30",
    "job_family": "Sales",
-   "roles": 88
+   "roles": 87
   },
   {
    "posted_week": "2026-11-30",
    "job_family": "Software Engineering",
-   "roles": 135
+   "roles": 134
   },
   {
    "posted_week": "2026-11-30",
    "job_family": "Solutions & Sales Engineering",
-   "roles": 41
+   "roles": 40
   },
   {
    "posted_week": "2026-12-07",
    "job_family": "AI & ML",
-   "roles": 36
+   "roles": 35
   },
   {
    "posted_week": "2026-12-07",
@@ -732,7 +732,7 @@
   {
    "posted_week": "2026-12-07",
    "job_family": "Operations & other",
-   "roles": 286
+   "roles": 282
   },
   {
    "posted_week": "2026-12-07",
@@ -742,12 +742,12 @@
   {
    "posted_week": "2026-12-07",
    "job_family": "Sales",
-   "roles": 76
+   "roles": 75
   },
   {
    "posted_week": "2026-12-07",
    "job_family": "Software Engineering",
-   "roles": 162
+   "roles": 161
   },
   {
    "posted_week": "2026-12-07",
@@ -792,7 +792,7 @@
   {
    "posted_week": "2026-12-14",
    "job_family": "Operations & other",
-   "roles": 262
+   "roles": 259
   },
   {
    "posted_week": "2026-12-14",
@@ -802,12 +802,12 @@
   {
    "posted_week": "2026-12-14",
    "job_family": "Sales",
-   "roles": 90
+   "roles": 91
   },
   {
    "posted_week": "2026-12-14",
    "job_family": "Software Engineering",
-   "roles": 181
+   "roles": 180
   },
   {
    "posted_week": "2026-12-14",
@@ -817,7 +817,7 @@
   {
    "posted_week": "2026-12-21",
    "job_family": "AI & ML",
-   "roles": 25
+   "roles": 26
   },
   {
    "posted_week": "2026-12-21",
@@ -852,7 +852,7 @@
   {
    "posted_week": "2026-12-21",
    "job_family": "Operations & other",
-   "roles": 155
+   "roles": 158
   },
   {
    "posted_week": "2026-12-21",
@@ -862,12 +862,12 @@
   {
    "posted_week": "2026-12-21",
    "job_family": "Sales",
-   "roles": 49
+   "roles": 50
   },
   {
    "posted_week": "2026-12-21",
    "job_family": "Software Engineering",
-   "roles": 90
+   "roles": 91
   },
   {
    "posted_week": "2026-12-21",
@@ -877,75 +877,60 @@
   {
    "posted_week": "2026-12-28",
    "job_family": "AI & ML",
+   "roles": 6
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Customer Success",
+   "roles": 4
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Design",
    "roles": 1
   },
   {
    "posted_week": "2026-12-28",
    "job_family": "Forward Deployed Engineering",
-   "roles": 1
-  },
-  {
-   "posted_week": "2026-12-28",
-   "job_family": "GTM Engineering & RevOps",
-   "roles": 1
-  },
-  {
-   "posted_week": "2026-12-28",
-   "job_family": "Marketing",
-   "roles": 6
-  },
-  {
-   "posted_week": "2026-12-28",
-   "job_family": "Operations & other",
-   "roles": 23
-  },
-  {
-   "posted_week": "2026-12-28",
-   "job_family": "Sales",
-   "roles": 13
-  },
-  {
-   "posted_week": "2026-12-28",
-   "job_family": "Software Engineering",
    "roles": 4
   },
   {
    "posted_week": "2026-12-28",
-   "job_family": "Solutions & Sales Engineering",
+   "job_family": "GTM Engineering & RevOps",
+   "roles": 3
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Marketing",
+   "roles": 8
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Operations & other",
+   "roles": 43
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Product",
    "roles": 1
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Sales",
+   "roles": 18
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Software Engineering",
+   "roles": 11
+  },
+  {
+   "posted_week": "2026-12-28",
+   "job_family": "Solutions & Sales Engineering",
+   "roles": 2
   }
  ],
  "daily": [
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Software Engineering",
-   "open_roles": 2932
-  },
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Design",
-   "open_roles": 263
-  },
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Data",
-   "open_roles": 205
-  },
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Marketing",
-   "open_roles": 533
-  },
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 397
-  },
-  {
-   "snapshot_date": "2026-11-03",
-   "job_family": "Sales",
-   "open_roles": 1368
-  },
   {
    "snapshot_date": "2026-11-03",
    "job_family": "Operations & other",
@@ -977,39 +962,44 @@
    "open_roles": 323
   },
   {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Marketing",
+   "open_roles": 533
+  },
+  {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 397
+  },
+  {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Software Engineering",
+   "open_roles": 2932
+  },
+  {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Design",
+   "open_roles": 263
+  },
+  {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Data",
+   "open_roles": 205
+  },
+  {
+   "snapshot_date": "2026-11-03",
+   "job_family": "Sales",
+   "open_roles": 1368
+  },
+  {
    "snapshot_date": "2026-11-04",
    "job_family": "Software Engineering",
    "open_roles": 2998
   },
   {
    "snapshot_date": "2026-11-04",
-   "job_family": "Design",
-   "open_roles": 264
-  },
-  {
-   "snapshot_date": "2026-11-04",
-   "job_family": "Data",
-   "open_roles": 209
-  },
-  {
-   "snapshot_date": "2026-11-04",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 399
-  },
-  {
-   "snapshot_date": "2026-11-04",
    "job_family": "Marketing",
    "open_roles": 532
-  },
-  {
-   "snapshot_date": "2026-11-04",
-   "job_family": "Sales",
-   "open_roles": 1370
-  },
-  {
-   "snapshot_date": "2026-11-04",
-   "job_family": "Operations & other",
-   "open_roles": 3407
   },
   {
    "snapshot_date": "2026-11-04",
@@ -1028,13 +1018,38 @@
   },
   {
    "snapshot_date": "2026-11-04",
+   "job_family": "Design",
+   "open_roles": 264
+  },
+  {
+   "snapshot_date": "2026-11-04",
    "job_family": "Product",
    "open_roles": 346
   },
   {
    "snapshot_date": "2026-11-04",
+   "job_family": "Data",
+   "open_roles": 209
+  },
+  {
+   "snapshot_date": "2026-11-04",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 399
+  },
+  {
+   "snapshot_date": "2026-11-04",
    "job_family": "Customer Success",
    "open_roles": 328
+  },
+  {
+   "snapshot_date": "2026-11-04",
+   "job_family": "Sales",
+   "open_roles": 1370
+  },
+  {
+   "snapshot_date": "2026-11-04",
+   "job_family": "Operations & other",
+   "open_roles": 3407
   },
   {
    "snapshot_date": "2026-11-05",
@@ -1050,21 +1065,6 @@
    "snapshot_date": "2026-11-05",
    "job_family": "Sales",
    "open_roles": 1361
-  },
-  {
-   "snapshot_date": "2026-11-05",
-   "job_family": "AI & ML",
-   "open_roles": 871
-  },
-  {
-   "snapshot_date": "2026-11-05",
-   "job_family": "Product",
-   "open_roles": 347
-  },
-  {
-   "snapshot_date": "2026-11-05",
-   "job_family": "Customer Success",
-   "open_roles": 332
   },
   {
    "snapshot_date": "2026-11-05",
@@ -1097,6 +1097,51 @@
    "open_roles": 207
   },
   {
+   "snapshot_date": "2026-11-05",
+   "job_family": "AI & ML",
+   "open_roles": 871
+  },
+  {
+   "snapshot_date": "2026-11-05",
+   "job_family": "Product",
+   "open_roles": 347
+  },
+  {
+   "snapshot_date": "2026-11-05",
+   "job_family": "Customer Success",
+   "open_roles": 332
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "Software Engineering",
+   "open_roles": 2976
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "Product",
+   "open_roles": 345
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 75
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "Data",
+   "open_roles": 201
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "Marketing",
+   "open_roles": 540
+  },
+  {
+   "snapshot_date": "2026-11-06",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 395
+  },
+  {
    "snapshot_date": "2026-11-06",
    "job_family": "Sales",
    "open_roles": 1363
@@ -1123,48 +1168,8 @@
   },
   {
    "snapshot_date": "2026-11-06",
-   "job_family": "Product",
-   "open_roles": 345
-  },
-  {
-   "snapshot_date": "2026-11-06",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 75
-  },
-  {
-   "snapshot_date": "2026-11-06",
-   "job_family": "Marketing",
-   "open_roles": 540
-  },
-  {
-   "snapshot_date": "2026-11-06",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 395
-  },
-  {
-   "snapshot_date": "2026-11-06",
    "job_family": "Design",
    "open_roles": 267
-  },
-  {
-   "snapshot_date": "2026-11-06",
-   "job_family": "Software Engineering",
-   "open_roles": 2976
-  },
-  {
-   "snapshot_date": "2026-11-06",
-   "job_family": "Data",
-   "open_roles": 201
-  },
-  {
-   "snapshot_date": "2026-11-07",
-   "job_family": "Operations & other",
-   "open_roles": 3369
-  },
-  {
-   "snapshot_date": "2026-11-07",
-   "job_family": "AI & ML",
-   "open_roles": 865
   },
   {
    "snapshot_date": "2026-11-07",
@@ -1188,6 +1193,21 @@
   },
   {
    "snapshot_date": "2026-11-07",
+   "job_family": "Software Engineering",
+   "open_roles": 2961
+  },
+  {
+   "snapshot_date": "2026-11-07",
+   "job_family": "Data",
+   "open_roles": 204
+  },
+  {
+   "snapshot_date": "2026-11-07",
+   "job_family": "Design",
+   "open_roles": 269
+  },
+  {
+   "snapshot_date": "2026-11-07",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 74
   },
@@ -1203,18 +1223,38 @@
   },
   {
    "snapshot_date": "2026-11-07",
-   "job_family": "Software Engineering",
-   "open_roles": 2961
+   "job_family": "Operations & other",
+   "open_roles": 3369
   },
   {
    "snapshot_date": "2026-11-07",
-   "job_family": "Data",
-   "open_roles": 204
+   "job_family": "AI & ML",
+   "open_roles": 865
   },
   {
-   "snapshot_date": "2026-11-07",
-   "job_family": "Design",
-   "open_roles": 269
+   "snapshot_date": "2026-11-08",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 74
+  },
+  {
+   "snapshot_date": "2026-11-08",
+   "job_family": "AI & ML",
+   "open_roles": 865
+  },
+  {
+   "snapshot_date": "2026-11-08",
+   "job_family": "Sales",
+   "open_roles": 1373
+  },
+  {
+   "snapshot_date": "2026-11-08",
+   "job_family": "Product",
+   "open_roles": 347
+  },
+  {
+   "snapshot_date": "2026-11-08",
+   "job_family": "Customer Success",
+   "open_roles": 336
   },
   {
    "snapshot_date": "2026-11-08",
@@ -1233,18 +1273,8 @@
   },
   {
    "snapshot_date": "2026-11-08",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 392
-  },
-  {
-   "snapshot_date": "2026-11-08",
    "job_family": "Marketing",
    "open_roles": 541
-  },
-  {
-   "snapshot_date": "2026-11-08",
-   "job_family": "Sales",
-   "open_roles": 1373
   },
   {
    "snapshot_date": "2026-11-08",
@@ -1253,43 +1283,13 @@
   },
   {
    "snapshot_date": "2026-11-08",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 392
+  },
+  {
+   "snapshot_date": "2026-11-08",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 272
-  },
-  {
-   "snapshot_date": "2026-11-08",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 74
-  },
-  {
-   "snapshot_date": "2026-11-08",
-   "job_family": "AI & ML",
-   "open_roles": 865
-  },
-  {
-   "snapshot_date": "2026-11-08",
-   "job_family": "Product",
-   "open_roles": 347
-  },
-  {
-   "snapshot_date": "2026-11-08",
-   "job_family": "Customer Success",
-   "open_roles": 336
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "job_family": "Sales",
-   "open_roles": 1373
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "job_family": "AI & ML",
-   "open_roles": 864
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "job_family": "Operations & other",
-   "open_roles": 3364
   },
   {
    "snapshot_date": "2026-11-09",
@@ -1305,11 +1305,6 @@
    "snapshot_date": "2026-11-09",
    "job_family": "Product",
    "open_roles": 347
-  },
-  {
-   "snapshot_date": "2026-11-09",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 74
   },
   {
    "snapshot_date": "2026-11-09",
@@ -1323,6 +1318,11 @@
   },
   {
    "snapshot_date": "2026-11-09",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 74
+  },
+  {
+   "snapshot_date": "2026-11-09",
    "job_family": "Design",
    "open_roles": 268
   },
@@ -1333,8 +1333,23 @@
   },
   {
    "snapshot_date": "2026-11-09",
+   "job_family": "Sales",
+   "open_roles": 1373
+  },
+  {
+   "snapshot_date": "2026-11-09",
    "job_family": "Data",
    "open_roles": 203
+  },
+  {
+   "snapshot_date": "2026-11-09",
+   "job_family": "AI & ML",
+   "open_roles": 864
+  },
+  {
+   "snapshot_date": "2026-11-09",
+   "job_family": "Operations & other",
+   "open_roles": 3364
   },
   {
    "snapshot_date": "2026-11-10",
@@ -1343,8 +1358,28 @@
   },
   {
    "snapshot_date": "2026-11-10",
+   "job_family": "Design",
+   "open_roles": 263
+  },
+  {
+   "snapshot_date": "2026-11-10",
+   "job_family": "Software Engineering",
+   "open_roles": 2967
+  },
+  {
+   "snapshot_date": "2026-11-10",
+   "job_family": "Marketing",
+   "open_roles": 565
+  },
+  {
+   "snapshot_date": "2026-11-10",
    "job_family": "AI & ML",
    "open_roles": 866
+  },
+  {
+   "snapshot_date": "2026-11-10",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 393
   },
   {
    "snapshot_date": "2026-11-10",
@@ -1355,6 +1390,11 @@
    "snapshot_date": "2026-11-10",
    "job_family": "Customer Success",
    "open_roles": 340
+  },
+  {
+   "snapshot_date": "2026-11-10",
+   "job_family": "Data",
+   "open_roles": 201
   },
   {
    "snapshot_date": "2026-11-10",
@@ -1372,29 +1412,9 @@
    "open_roles": 74
   },
   {
-   "snapshot_date": "2026-11-10",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 393
-  },
-  {
-   "snapshot_date": "2026-11-10",
-   "job_family": "Marketing",
-   "open_roles": 565
-  },
-  {
-   "snapshot_date": "2026-11-10",
-   "job_family": "Design",
-   "open_roles": 263
-  },
-  {
-   "snapshot_date": "2026-11-10",
-   "job_family": "Software Engineering",
-   "open_roles": 2967
-  },
-  {
-   "snapshot_date": "2026-11-10",
-   "job_family": "Data",
-   "open_roles": 201
+   "snapshot_date": "2026-11-11",
+   "job_family": "Sales",
+   "open_roles": 1387
   },
   {
    "snapshot_date": "2026-11-11",
@@ -1403,23 +1423,8 @@
   },
   {
    "snapshot_date": "2026-11-11",
-   "job_family": "Sales",
-   "open_roles": 1387
-  },
-  {
-   "snapshot_date": "2026-11-11",
-   "job_family": "Product",
-   "open_roles": 342
-  },
-  {
-   "snapshot_date": "2026-11-11",
-   "job_family": "AI & ML",
-   "open_roles": 868
-  },
-  {
-   "snapshot_date": "2026-11-11",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 74
+   "job_family": "Operations & other",
+   "open_roles": 3372
   },
   {
    "snapshot_date": "2026-11-11",
@@ -1428,8 +1433,33 @@
   },
   {
    "snapshot_date": "2026-11-11",
-   "job_family": "Operations & other",
-   "open_roles": 3372
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 74
+  },
+  {
+   "snapshot_date": "2026-11-11",
+   "job_family": "AI & ML",
+   "open_roles": 868
+  },
+  {
+   "snapshot_date": "2026-11-11",
+   "job_family": "Software Engineering",
+   "open_roles": 2981
+  },
+  {
+   "snapshot_date": "2026-11-11",
+   "job_family": "Product",
+   "open_roles": 342
+  },
+  {
+   "snapshot_date": "2026-11-11",
+   "job_family": "Design",
+   "open_roles": 263
+  },
+  {
+   "snapshot_date": "2026-11-11",
+   "job_family": "Data",
+   "open_roles": 200
   },
   {
    "snapshot_date": "2026-11-11",
@@ -1442,19 +1472,19 @@
    "open_roles": 562
   },
   {
-   "snapshot_date": "2026-11-11",
-   "job_family": "Software Engineering",
-   "open_roles": 2981
+   "snapshot_date": "2026-11-12",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 74
   },
   {
-   "snapshot_date": "2026-11-11",
-   "job_family": "Design",
-   "open_roles": 263
+   "snapshot_date": "2026-11-12",
+   "job_family": "AI & ML",
+   "open_roles": 870
   },
   {
-   "snapshot_date": "2026-11-11",
-   "job_family": "Data",
-   "open_roles": 200
+   "snapshot_date": "2026-11-12",
+   "job_family": "Product",
+   "open_roles": 344
   },
   {
    "snapshot_date": "2026-11-12",
@@ -1468,18 +1498,13 @@
   },
   {
    "snapshot_date": "2026-11-12",
-   "job_family": "Data",
-   "open_roles": 199
-  },
-  {
-   "snapshot_date": "2026-11-12",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 394
   },
   {
    "snapshot_date": "2026-11-12",
-   "job_family": "Marketing",
-   "open_roles": 558
+   "job_family": "Data",
+   "open_roles": 199
   },
   {
    "snapshot_date": "2026-11-12",
@@ -1498,63 +1523,13 @@
   },
   {
    "snapshot_date": "2026-11-12",
+   "job_family": "Marketing",
+   "open_roles": 558
+  },
+  {
+   "snapshot_date": "2026-11-12",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 272
-  },
-  {
-   "snapshot_date": "2026-11-12",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 74
-  },
-  {
-   "snapshot_date": "2026-11-12",
-   "job_family": "AI & ML",
-   "open_roles": 870
-  },
-  {
-   "snapshot_date": "2026-11-12",
-   "job_family": "Product",
-   "open_roles": 344
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Design",
-   "open_roles": 265
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "AI & ML",
-   "open_roles": 867
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Software Engineering",
-   "open_roles": 2969
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 274
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Data",
-   "open_roles": 199
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Product",
-   "open_roles": 341
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 74
-  },
-  {
-   "snapshot_date": "2026-11-13",
-   "job_family": "Sales",
-   "open_roles": 1408
   },
   {
    "snapshot_date": "2026-11-13",
@@ -1568,6 +1543,16 @@
   },
   {
    "snapshot_date": "2026-11-13",
+   "job_family": "AI & ML",
+   "open_roles": 867
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 274
+  },
+  {
+   "snapshot_date": "2026-11-13",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 393
   },
@@ -1577,14 +1562,44 @@
    "open_roles": 553
   },
   {
-   "snapshot_date": "2026-11-14",
-   "job_family": "Marketing",
-   "open_roles": 556
+   "snapshot_date": "2026-11-13",
+   "job_family": "Product",
+   "open_roles": 341
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 74
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "Design",
+   "open_roles": 265
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "Software Engineering",
+   "open_roles": 2969
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "Data",
+   "open_roles": 199
+  },
+  {
+   "snapshot_date": "2026-11-13",
+   "job_family": "Sales",
+   "open_roles": 1408
   },
   {
    "snapshot_date": "2026-11-14",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 393
+   "job_family": "AI & ML",
+   "open_roles": 859
+  },
+  {
+   "snapshot_date": "2026-11-14",
+   "job_family": "Product",
+   "open_roles": 337
   },
   {
    "snapshot_date": "2026-11-14",
@@ -1608,23 +1623,13 @@
   },
   {
    "snapshot_date": "2026-11-14",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 70
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 393
   },
   {
    "snapshot_date": "2026-11-14",
-   "job_family": "AI & ML",
-   "open_roles": 859
-  },
-  {
-   "snapshot_date": "2026-11-14",
-   "job_family": "Product",
-   "open_roles": 337
-  },
-  {
-   "snapshot_date": "2026-11-14",
-   "job_family": "Data",
-   "open_roles": 200
+   "job_family": "Marketing",
+   "open_roles": 556
   },
   {
    "snapshot_date": "2026-11-14",
@@ -1637,19 +1642,19 @@
    "open_roles": 255
   },
   {
-   "snapshot_date": "2026-11-15",
-   "job_family": "Software Engineering",
-   "open_roles": 2968
-  },
-  {
-   "snapshot_date": "2026-11-15",
-   "job_family": "Design",
-   "open_roles": 257
-  },
-  {
-   "snapshot_date": "2026-11-15",
+   "snapshot_date": "2026-11-14",
    "job_family": "Data",
    "open_roles": 200
+  },
+  {
+   "snapshot_date": "2026-11-14",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 70
+  },
+  {
+   "snapshot_date": "2026-11-15",
+   "job_family": "Product",
+   "open_roles": 337
   },
   {
    "snapshot_date": "2026-11-15",
@@ -1660,6 +1665,11 @@
    "snapshot_date": "2026-11-15",
    "job_family": "Marketing",
    "open_roles": 555
+  },
+  {
+   "snapshot_date": "2026-11-15",
+   "job_family": "Software Engineering",
+   "open_roles": 2968
   },
   {
    "snapshot_date": "2026-11-15",
@@ -1688,23 +1698,23 @@
   },
   {
    "snapshot_date": "2026-11-15",
+   "job_family": "Design",
+   "open_roles": 257
+  },
+  {
+   "snapshot_date": "2026-11-15",
+   "job_family": "Data",
+   "open_roles": 200
+  },
+  {
+   "snapshot_date": "2026-11-15",
    "job_family": "AI & ML",
    "open_roles": 863
   },
   {
-   "snapshot_date": "2026-11-15",
-   "job_family": "Product",
-   "open_roles": 337
-  },
-  {
    "snapshot_date": "2026-11-16",
-   "job_family": "Product",
-   "open_roles": 337
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "job_family": "AI & ML",
-   "open_roles": 861
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 263
   },
   {
    "snapshot_date": "2026-11-16",
@@ -1713,23 +1723,13 @@
   },
   {
    "snapshot_date": "2026-11-16",
-   "job_family": "Operations & other",
-   "open_roles": 3411
+   "job_family": "AI & ML",
+   "open_roles": 861
   },
   {
    "snapshot_date": "2026-11-16",
-   "job_family": "Customer Success",
-   "open_roles": 347
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "job_family": "Sales",
-   "open_roles": 1415
-  },
-  {
-   "snapshot_date": "2026-11-16",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 263
+   "job_family": "Product",
+   "open_roles": 337
   },
   {
    "snapshot_date": "2026-11-16",
@@ -1748,6 +1748,16 @@
   },
   {
    "snapshot_date": "2026-11-16",
+   "job_family": "Sales",
+   "open_roles": 1415
+  },
+  {
+   "snapshot_date": "2026-11-16",
+   "job_family": "Customer Success",
+   "open_roles": 347
+  },
+  {
+   "snapshot_date": "2026-11-16",
    "job_family": "Design",
    "open_roles": 256
   },
@@ -1757,19 +1767,14 @@
    "open_roles": 197
   },
   {
-   "snapshot_date": "2026-11-17",
-   "job_family": "Sales",
-   "open_roles": 1421
-  },
-  {
-   "snapshot_date": "2026-11-17",
-   "job_family": "Customer Success",
-   "open_roles": 341
-  },
-  {
-   "snapshot_date": "2026-11-17",
+   "snapshot_date": "2026-11-16",
    "job_family": "Operations & other",
-   "open_roles": 3394
+   "open_roles": 3411
+  },
+  {
+   "snapshot_date": "2026-11-17",
+   "job_family": "Marketing",
+   "open_roles": 551
   },
   {
    "snapshot_date": "2026-11-17",
@@ -1793,13 +1798,18 @@
   },
   {
    "snapshot_date": "2026-11-17",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 390
+   "job_family": "Sales",
+   "open_roles": 1421
   },
   {
    "snapshot_date": "2026-11-17",
-   "job_family": "Marketing",
-   "open_roles": 551
+   "job_family": "Customer Success",
+   "open_roles": 341
+  },
+  {
+   "snapshot_date": "2026-11-17",
+   "job_family": "Operations & other",
+   "open_roles": 3394
   },
   {
    "snapshot_date": "2026-11-17",
@@ -1817,19 +1827,39 @@
    "open_roles": 196
   },
   {
+   "snapshot_date": "2026-11-17",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 390
+  },
+  {
+   "snapshot_date": "2026-11-18",
+   "job_family": "Product",
+   "open_roles": 335
+  },
+  {
    "snapshot_date": "2026-11-18",
    "job_family": "Marketing",
    "open_roles": 552
   },
   {
    "snapshot_date": "2026-11-18",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 389
+   "job_family": "Software Engineering",
+   "open_roles": 2946
+  },
+  {
+   "snapshot_date": "2026-11-18",
+   "job_family": "Design",
+   "open_roles": 256
   },
   {
    "snapshot_date": "2026-11-18",
    "job_family": "Sales",
    "open_roles": 1432
+  },
+  {
+   "snapshot_date": "2026-11-18",
+   "job_family": "Data",
+   "open_roles": 194
   },
   {
    "snapshot_date": "2026-11-18",
@@ -1853,53 +1883,13 @@
   },
   {
    "snapshot_date": "2026-11-18",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 389
+  },
+  {
+   "snapshot_date": "2026-11-18",
    "job_family": "AI & ML",
    "open_roles": 862
-  },
-  {
-   "snapshot_date": "2026-11-18",
-   "job_family": "Product",
-   "open_roles": 335
-  },
-  {
-   "snapshot_date": "2026-11-18",
-   "job_family": "Software Engineering",
-   "open_roles": 2946
-  },
-  {
-   "snapshot_date": "2026-11-18",
-   "job_family": "Design",
-   "open_roles": 256
-  },
-  {
-   "snapshot_date": "2026-11-18",
-   "job_family": "Data",
-   "open_roles": 194
-  },
-  {
-   "snapshot_date": "2026-11-19",
-   "job_family": "Software Engineering",
-   "open_roles": 2942
-  },
-  {
-   "snapshot_date": "2026-11-19",
-   "job_family": "Design",
-   "open_roles": 253
-  },
-  {
-   "snapshot_date": "2026-11-19",
-   "job_family": "Data",
-   "open_roles": 196
-  },
-  {
-   "snapshot_date": "2026-11-19",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 394
-  },
-  {
-   "snapshot_date": "2026-11-19",
-   "job_family": "Marketing",
-   "open_roles": 555
   },
   {
    "snapshot_date": "2026-11-19",
@@ -1910,6 +1900,16 @@
    "snapshot_date": "2026-11-19",
    "job_family": "Customer Success",
    "open_roles": 340
+  },
+  {
+   "snapshot_date": "2026-11-19",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 394
+  },
+  {
+   "snapshot_date": "2026-11-19",
+   "job_family": "Marketing",
+   "open_roles": 555
   },
   {
    "snapshot_date": "2026-11-19",
@@ -1937,14 +1937,19 @@
    "open_roles": 68
   },
   {
-   "snapshot_date": "2026-11-20",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 384
+   "snapshot_date": "2026-11-19",
+   "job_family": "Software Engineering",
+   "open_roles": 2942
   },
   {
-   "snapshot_date": "2026-11-20",
-   "job_family": "Marketing",
-   "open_roles": 566
+   "snapshot_date": "2026-11-19",
+   "job_family": "Design",
+   "open_roles": 253
+  },
+  {
+   "snapshot_date": "2026-11-19",
+   "job_family": "Data",
+   "open_roles": 196
   },
   {
    "snapshot_date": "2026-11-20",
@@ -1955,6 +1960,16 @@
    "snapshot_date": "2026-11-20",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 275
+  },
+  {
+   "snapshot_date": "2026-11-20",
+   "job_family": "Marketing",
+   "open_roles": 566
+  },
+  {
+   "snapshot_date": "2026-11-20",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 384
   },
   {
    "snapshot_date": "2026-11-20",
@@ -1983,6 +1998,11 @@
   },
   {
    "snapshot_date": "2026-11-20",
+   "job_family": "Software Engineering",
+   "open_roles": 2925
+  },
+  {
+   "snapshot_date": "2026-11-20",
    "job_family": "Design",
    "open_roles": 250
   },
@@ -1992,34 +2012,9 @@
    "open_roles": 196
   },
   {
-   "snapshot_date": "2026-11-20",
-   "job_family": "Software Engineering",
-   "open_roles": 2925
-  },
-  {
-   "snapshot_date": "2026-11-21",
-   "job_family": "Data",
-   "open_roles": 197
-  },
-  {
-   "snapshot_date": "2026-11-21",
-   "job_family": "Customer Success",
-   "open_roles": 328
-  },
-  {
-   "snapshot_date": "2026-11-21",
-   "job_family": "AI & ML",
-   "open_roles": 846
-  },
-  {
    "snapshot_date": "2026-11-21",
    "job_family": "Product",
    "open_roles": 330
-  },
-  {
-   "snapshot_date": "2026-11-21",
-   "job_family": "Software Engineering",
-   "open_roles": 2922
   },
   {
    "snapshot_date": "2026-11-21",
@@ -2028,8 +2023,8 @@
   },
   {
    "snapshot_date": "2026-11-21",
-   "job_family": "Operations & other",
-   "open_roles": 3372
+   "job_family": "Software Engineering",
+   "open_roles": 2922
   },
   {
    "snapshot_date": "2026-11-21",
@@ -2038,13 +2033,33 @@
   },
   {
    "snapshot_date": "2026-11-21",
+   "job_family": "Sales",
+   "open_roles": 1449
+  },
+  {
+   "snapshot_date": "2026-11-21",
+   "job_family": "Customer Success",
+   "open_roles": 328
+  },
+  {
+   "snapshot_date": "2026-11-21",
+   "job_family": "Data",
+   "open_roles": 197
+  },
+  {
+   "snapshot_date": "2026-11-21",
+   "job_family": "Operations & other",
+   "open_roles": 3372
+  },
+  {
+   "snapshot_date": "2026-11-21",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 276
   },
   {
    "snapshot_date": "2026-11-21",
-   "job_family": "Sales",
-   "open_roles": 1449
+   "job_family": "AI & ML",
+   "open_roles": 846
   },
   {
    "snapshot_date": "2026-11-21",
@@ -2058,13 +2073,13 @@
   },
   {
    "snapshot_date": "2026-11-22",
-   "job_family": "Marketing",
-   "open_roles": 566
+   "job_family": "Design",
+   "open_roles": 254
   },
   {
    "snapshot_date": "2026-11-22",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 389
+   "job_family": "Data",
+   "open_roles": 197
   },
   {
    "snapshot_date": "2026-11-22",
@@ -2075,6 +2090,16 @@
    "snapshot_date": "2026-11-22",
    "job_family": "Customer Success",
    "open_roles": 327
+  },
+  {
+   "snapshot_date": "2026-11-22",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 389
+  },
+  {
+   "snapshot_date": "2026-11-22",
+   "job_family": "Marketing",
+   "open_roles": 566
   },
   {
    "snapshot_date": "2026-11-22",
@@ -2107,14 +2132,49 @@
    "open_roles": 2922
   },
   {
-   "snapshot_date": "2026-11-22",
-   "job_family": "Design",
-   "open_roles": 254
+   "snapshot_date": "2026-11-24",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 399
   },
   {
-   "snapshot_date": "2026-11-22",
-   "job_family": "Data",
-   "open_roles": 197
+   "snapshot_date": "2026-11-24",
+   "job_family": "Marketing",
+   "open_roles": 563
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "Sales",
+   "open_roles": 1459
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "Customer Success",
+   "open_roles": 323
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "Operations & other",
+   "open_roles": 3372
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "AI & ML",
+   "open_roles": 843
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 279
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "Product",
+   "open_roles": 334
+  },
+  {
+   "snapshot_date": "2026-11-24",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 63
   },
   {
    "snapshot_date": "2026-11-24",
@@ -2132,49 +2192,9 @@
    "open_roles": 188
   },
   {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Operations & other",
-   "open_roles": 3372
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Sales",
-   "open_roles": 1459
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Customer Success",
-   "open_roles": 323
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 279
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 399
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Marketing",
-   "open_roles": 563
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "Product",
-   "open_roles": 334
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 63
-  },
-  {
-   "snapshot_date": "2026-11-24",
-   "job_family": "AI & ML",
-   "open_roles": 843
+   "snapshot_date": "2026-11-25",
+   "job_family": "Data",
+   "open_roles": 188
   },
   {
    "snapshot_date": "2026-11-25",
@@ -2208,8 +2228,8 @@
   },
   {
    "snapshot_date": "2026-11-25",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 67
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 404
   },
   {
    "snapshot_date": "2026-11-25",
@@ -2218,8 +2238,8 @@
   },
   {
    "snapshot_date": "2026-11-25",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 404
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 67
   },
   {
    "snapshot_date": "2026-11-25",
@@ -2230,31 +2250,6 @@
    "snapshot_date": "2026-11-25",
    "job_family": "Software Engineering",
    "open_roles": 2944
-  },
-  {
-   "snapshot_date": "2026-11-25",
-   "job_family": "Data",
-   "open_roles": 188
-  },
-  {
-   "snapshot_date": "2026-11-26",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 404
-  },
-  {
-   "snapshot_date": "2026-11-26",
-   "job_family": "Marketing",
-   "open_roles": 566
-  },
-  {
-   "snapshot_date": "2026-11-26",
-   "job_family": "Operations & other",
-   "open_roles": 3353
-  },
-  {
-   "snapshot_date": "2026-11-26",
-   "job_family": "AI & ML",
-   "open_roles": 843
   },
   {
    "snapshot_date": "2026-11-26",
@@ -2273,18 +2268,13 @@
   },
   {
    "snapshot_date": "2026-11-26",
-   "job_family": "Product",
-   "open_roles": 330
-  },
-  {
-   "snapshot_date": "2026-11-26",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 66
-  },
-  {
-   "snapshot_date": "2026-11-26",
    "job_family": "Data",
    "open_roles": 186
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "Marketing",
+   "open_roles": 566
   },
   {
    "snapshot_date": "2026-11-26",
@@ -2295,6 +2285,46 @@
    "snapshot_date": "2026-11-26",
    "job_family": "Design",
    "open_roles": 249
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "Product",
+   "open_roles": 330
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 404
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 66
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "Operations & other",
+   "open_roles": 3353
+  },
+  {
+   "snapshot_date": "2026-11-26",
+   "job_family": "AI & ML",
+   "open_roles": 843
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 66
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "job_family": "Marketing",
+   "open_roles": 562
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "job_family": "Software Engineering",
+   "open_roles": 2941
   },
   {
    "snapshot_date": "2026-11-27",
@@ -2313,8 +2343,23 @@
   },
   {
    "snapshot_date": "2026-11-27",
+   "job_family": "Design",
+   "open_roles": 249
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "job_family": "Data",
+   "open_roles": 186
+  },
+  {
+   "snapshot_date": "2026-11-27",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 284
+  },
+  {
+   "snapshot_date": "2026-11-27",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 404
   },
   {
    "snapshot_date": "2026-11-27",
@@ -2327,54 +2372,9 @@
    "open_roles": 330
   },
   {
-   "snapshot_date": "2026-11-27",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 66
-  },
-  {
-   "snapshot_date": "2026-11-27",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 404
-  },
-  {
-   "snapshot_date": "2026-11-27",
-   "job_family": "Marketing",
-   "open_roles": 562
-  },
-  {
-   "snapshot_date": "2026-11-27",
-   "job_family": "Software Engineering",
-   "open_roles": 2941
-  },
-  {
-   "snapshot_date": "2026-11-27",
-   "job_family": "Design",
-   "open_roles": 249
-  },
-  {
-   "snapshot_date": "2026-11-27",
-   "job_family": "Data",
-   "open_roles": 186
-  },
-  {
    "snapshot_date": "2026-11-28",
-   "job_family": "Data",
-   "open_roles": 187
-  },
-  {
-   "snapshot_date": "2026-11-28",
-   "job_family": "Software Engineering",
-   "open_roles": 2941
-  },
-  {
-   "snapshot_date": "2026-11-28",
-   "job_family": "Design",
-   "open_roles": 249
-  },
-  {
-   "snapshot_date": "2026-11-28",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 67
+   "job_family": "Operations & other",
+   "open_roles": 3346
   },
   {
    "snapshot_date": "2026-11-28",
@@ -2385,6 +2385,16 @@
    "snapshot_date": "2026-11-28",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 403
+  },
+  {
+   "snapshot_date": "2026-11-28",
+   "job_family": "AI & ML",
+   "open_roles": 844
+  },
+  {
+   "snapshot_date": "2026-11-28",
+   "job_family": "Sales",
+   "open_roles": 1454
   },
   {
    "snapshot_date": "2026-11-28",
@@ -2403,18 +2413,38 @@
   },
   {
    "snapshot_date": "2026-11-28",
-   "job_family": "Operations & other",
-   "open_roles": 3346
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 67
   },
   {
    "snapshot_date": "2026-11-28",
-   "job_family": "AI & ML",
-   "open_roles": 844
+   "job_family": "Data",
+   "open_roles": 187
   },
   {
    "snapshot_date": "2026-11-28",
-   "job_family": "Sales",
-   "open_roles": 1454
+   "job_family": "Software Engineering",
+   "open_roles": 2941
+  },
+  {
+   "snapshot_date": "2026-11-28",
+   "job_family": "Design",
+   "open_roles": 249
+  },
+  {
+   "snapshot_date": "2026-11-29",
+   "job_family": "Data",
+   "open_roles": 186
+  },
+  {
+   "snapshot_date": "2026-11-29",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 68
+  },
+  {
+   "snapshot_date": "2026-11-29",
+   "job_family": "Marketing",
+   "open_roles": 556
   },
   {
    "snapshot_date": "2026-11-29",
@@ -2425,6 +2455,11 @@
    "snapshot_date": "2026-11-29",
    "job_family": "AI & ML",
    "open_roles": 844
+  },
+  {
+   "snapshot_date": "2026-11-29",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 406
   },
   {
    "snapshot_date": "2026-11-29",
@@ -2448,21 +2483,6 @@
   },
   {
    "snapshot_date": "2026-11-29",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 68
-  },
-  {
-   "snapshot_date": "2026-11-29",
-   "job_family": "Marketing",
-   "open_roles": 556
-  },
-  {
-   "snapshot_date": "2026-11-29",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 406
-  },
-  {
-   "snapshot_date": "2026-11-29",
    "job_family": "Design",
    "open_roles": 250
   },
@@ -2472,34 +2492,9 @@
    "open_roles": 2942
   },
   {
-   "snapshot_date": "2026-11-29",
-   "job_family": "Data",
-   "open_roles": 186
-  },
-  {
-   "snapshot_date": "2026-12-01",
-   "job_family": "Data",
-   "open_roles": 181
-  },
-  {
-   "snapshot_date": "2026-12-01",
-   "job_family": "Software Engineering",
-   "open_roles": 2910
-  },
-  {
    "snapshot_date": "2026-12-01",
    "job_family": "Design",
    "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-01",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 276
-  },
-  {
-   "snapshot_date": "2026-12-01",
-   "job_family": "Product",
-   "open_roles": 335
   },
   {
    "snapshot_date": "2026-12-01",
@@ -2508,13 +2503,13 @@
   },
   {
    "snapshot_date": "2026-12-01",
-   "job_family": "Marketing",
-   "open_roles": 525
+   "job_family": "Software Engineering",
+   "open_roles": 2910
   },
   {
    "snapshot_date": "2026-12-01",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 67
+   "job_family": "Data",
+   "open_roles": 181
   },
   {
    "snapshot_date": "2026-12-01",
@@ -2537,29 +2532,24 @@
    "open_roles": 833
   },
   {
-   "snapshot_date": "2026-12-02",
-   "job_family": "Design",
-   "open_roles": 247
+   "snapshot_date": "2026-12-01",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 276
   },
   {
-   "snapshot_date": "2026-12-02",
-   "job_family": "Software Engineering",
-   "open_roles": 2904
-  },
-  {
-   "snapshot_date": "2026-12-02",
-   "job_family": "Data",
-   "open_roles": 174
-  },
-  {
-   "snapshot_date": "2026-12-02",
+   "snapshot_date": "2026-12-01",
    "job_family": "Marketing",
-   "open_roles": 517
+   "open_roles": 525
   },
   {
-   "snapshot_date": "2026-12-02",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 406
+   "snapshot_date": "2026-12-01",
+   "job_family": "Product",
+   "open_roles": 335
+  },
+  {
+   "snapshot_date": "2026-12-01",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 67
   },
   {
    "snapshot_date": "2026-12-02",
@@ -2583,8 +2573,23 @@
   },
   {
    "snapshot_date": "2026-12-02",
+   "job_family": "Marketing",
+   "open_roles": 517
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 406
+  },
+  {
+   "snapshot_date": "2026-12-02",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 277
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "job_family": "Design",
+   "open_roles": 247
   },
   {
    "snapshot_date": "2026-12-02",
@@ -2597,14 +2602,44 @@
    "open_roles": 67
   },
   {
+   "snapshot_date": "2026-12-02",
+   "job_family": "Software Engineering",
+   "open_roles": 2904
+  },
+  {
+   "snapshot_date": "2026-12-02",
+   "job_family": "Data",
+   "open_roles": 174
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "job_family": "Product",
+   "open_roles": 338
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 69
+  },
+  {
    "snapshot_date": "2026-12-03",
    "job_family": "Marketing",
    "open_roles": 513
   },
   {
    "snapshot_date": "2026-12-03",
+   "job_family": "Data",
+   "open_roles": 175
+  },
+  {
+   "snapshot_date": "2026-12-03",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 416
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "job_family": "Software Engineering",
+   "open_roles": 2913
   },
   {
    "snapshot_date": "2026-12-03",
@@ -2615,6 +2650,11 @@
    "snapshot_date": "2026-12-03",
    "job_family": "AI & ML",
    "open_roles": 821
+  },
+  {
+   "snapshot_date": "2026-12-03",
+   "job_family": "Design",
+   "open_roles": 250
   },
   {
    "snapshot_date": "2026-12-03",
@@ -2632,36 +2672,6 @@
    "open_roles": 278
   },
   {
-   "snapshot_date": "2026-12-03",
-   "job_family": "Product",
-   "open_roles": 338
-  },
-  {
-   "snapshot_date": "2026-12-03",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 69
-  },
-  {
-   "snapshot_date": "2026-12-03",
-   "job_family": "Design",
-   "open_roles": 250
-  },
-  {
-   "snapshot_date": "2026-12-03",
-   "job_family": "Data",
-   "open_roles": 175
-  },
-  {
-   "snapshot_date": "2026-12-03",
-   "job_family": "Software Engineering",
-   "open_roles": 2913
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "Software Engineering",
-   "open_roles": 2900
-  },
-  {
    "snapshot_date": "2026-12-04",
    "job_family": "Design",
    "open_roles": 254
@@ -2670,31 +2680,6 @@
    "snapshot_date": "2026-12-04",
    "job_family": "Data",
    "open_roles": 170
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "Sales",
-   "open_roles": 1444
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 69
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "Marketing",
-   "open_roles": 509
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 263
-  },
-  {
-   "snapshot_date": "2026-12-04",
-   "job_family": "Operations & other",
-   "open_roles": 3359
   },
   {
    "snapshot_date": "2026-12-04",
@@ -2708,8 +2693,18 @@
   },
   {
    "snapshot_date": "2026-12-04",
+   "job_family": "Marketing",
+   "open_roles": 509
+  },
+  {
+   "snapshot_date": "2026-12-04",
    "job_family": "Product",
    "open_roles": 334
+  },
+  {
+   "snapshot_date": "2026-12-04",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 69
   },
   {
    "snapshot_date": "2026-12-04",
@@ -2717,24 +2712,24 @@
    "open_roles": 417
   },
   {
-   "snapshot_date": "2026-12-05",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 412
+   "snapshot_date": "2026-12-04",
+   "job_family": "Software Engineering",
+   "open_roles": 2900
   },
   {
-   "snapshot_date": "2026-12-05",
-   "job_family": "Marketing",
-   "open_roles": 512
+   "snapshot_date": "2026-12-04",
+   "job_family": "Sales",
+   "open_roles": 1444
   },
   {
-   "snapshot_date": "2026-12-05",
-   "job_family": "Operations & other",
-   "open_roles": 3373
-  },
-  {
-   "snapshot_date": "2026-12-05",
+   "snapshot_date": "2026-12-04",
    "job_family": "Forward Deployed Engineering",
-   "open_roles": 262
+   "open_roles": 263
+  },
+  {
+   "snapshot_date": "2026-12-04",
+   "job_family": "Operations & other",
+   "open_roles": 3359
   },
   {
    "snapshot_date": "2026-12-05",
@@ -2748,6 +2743,16 @@
   },
   {
    "snapshot_date": "2026-12-05",
+   "job_family": "Operations & other",
+   "open_roles": 3373
+  },
+  {
+   "snapshot_date": "2026-12-05",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 262
+  },
+  {
+   "snapshot_date": "2026-12-05",
    "job_family": "AI & ML",
    "open_roles": 811
   },
@@ -2755,6 +2760,16 @@
    "snapshot_date": "2026-12-05",
    "job_family": "Product",
    "open_roles": 332
+  },
+  {
+   "snapshot_date": "2026-12-05",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 412
+  },
+  {
+   "snapshot_date": "2026-12-05",
+   "job_family": "Marketing",
+   "open_roles": 512
   },
   {
    "snapshot_date": "2026-12-05",
@@ -2778,13 +2793,18 @@
   },
   {
    "snapshot_date": "2026-12-06",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 411
+   "job_family": "Data",
+   "open_roles": 170
   },
   {
    "snapshot_date": "2026-12-06",
-   "job_family": "Marketing",
-   "open_roles": 512
+   "job_family": "Software Engineering",
+   "open_roles": 2902
+  },
+  {
+   "snapshot_date": "2026-12-06",
+   "job_family": "Design",
+   "open_roles": 257
   },
   {
    "snapshot_date": "2026-12-06",
@@ -2818,68 +2838,23 @@
   },
   {
    "snapshot_date": "2026-12-06",
+   "job_family": "Marketing",
+   "open_roles": 512
+  },
+  {
+   "snapshot_date": "2026-12-06",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 69
   },
   {
    "snapshot_date": "2026-12-06",
-   "job_family": "Design",
-   "open_roles": 257
-  },
-  {
-   "snapshot_date": "2026-12-06",
-   "job_family": "Data",
-   "open_roles": 170
-  },
-  {
-   "snapshot_date": "2026-12-06",
-   "job_family": "Software Engineering",
-   "open_roles": 2902
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "AI & ML",
-   "open_roles": 808
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Sales",
-   "open_roles": 1444
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 411
   },
   {
    "snapshot_date": "2026-12-08",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 71
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Product",
-   "open_roles": 327
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 265
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Operations & other",
-   "open_roles": 3391
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Customer Success",
-   "open_roles": 315
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 413
-  },
-  {
-   "snapshot_date": "2026-12-08",
-   "job_family": "Marketing",
-   "open_roles": 504
   },
   {
    "snapshot_date": "2026-12-08",
@@ -2897,9 +2872,59 @@
    "open_roles": 163
   },
   {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Sales",
+   "open_roles": 1444
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Customer Success",
+   "open_roles": 315
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Operations & other",
+   "open_roles": 3391
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 265
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "AI & ML",
+   "open_roles": 808
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 413
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Product",
+   "open_roles": 327
+  },
+  {
+   "snapshot_date": "2026-12-08",
+   "job_family": "Marketing",
+   "open_roles": 504
+  },
+  {
+   "snapshot_date": "2026-12-09",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 265
+  },
+  {
    "snapshot_date": "2026-12-09",
    "job_family": "Design",
    "open_roles": 252
+  },
+  {
+   "snapshot_date": "2026-12-09",
+   "job_family": "Customer Success",
+   "open_roles": 310
   },
   {
    "snapshot_date": "2026-12-09",
@@ -2910,6 +2935,11 @@
    "snapshot_date": "2026-12-09",
    "job_family": "Data",
    "open_roles": 167
+  },
+  {
+   "snapshot_date": "2026-12-09",
+   "job_family": "Product",
+   "open_roles": 331
   },
   {
    "snapshot_date": "2026-12-09",
@@ -2942,31 +2972,6 @@
    "open_roles": 72
   },
   {
-   "snapshot_date": "2026-12-09",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 265
-  },
-  {
-   "snapshot_date": "2026-12-09",
-   "job_family": "Customer Success",
-   "open_roles": 310
-  },
-  {
-   "snapshot_date": "2026-12-09",
-   "job_family": "Product",
-   "open_roles": 331
-  },
-  {
-   "snapshot_date": "2026-12-10",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 412
-  },
-  {
-   "snapshot_date": "2026-12-10",
-   "job_family": "Marketing",
-   "open_roles": 509
-  },
-  {
    "snapshot_date": "2026-12-10",
    "job_family": "Sales",
    "open_roles": 1457
@@ -2988,8 +2993,18 @@
   },
   {
    "snapshot_date": "2026-12-10",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 412
+  },
+  {
+   "snapshot_date": "2026-12-10",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 73
+  },
+  {
+   "snapshot_date": "2026-12-10",
+   "job_family": "Marketing",
+   "open_roles": 509
   },
   {
    "snapshot_date": "2026-12-10",
@@ -3018,18 +3033,33 @@
   },
   {
    "snapshot_date": "2026-12-11",
+   "job_family": "Sales",
+   "open_roles": 1477
+  },
+  {
+   "snapshot_date": "2026-12-11",
    "job_family": "Marketing",
    "open_roles": 514
   },
   {
    "snapshot_date": "2026-12-11",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 417
+   "job_family": "Software Engineering",
+   "open_roles": 2880
   },
   {
    "snapshot_date": "2026-12-11",
-   "job_family": "Sales",
-   "open_roles": 1477
+   "job_family": "Design",
+   "open_roles": 247
+  },
+  {
+   "snapshot_date": "2026-12-11",
+   "job_family": "Data",
+   "open_roles": 167
+  },
+  {
+   "snapshot_date": "2026-12-11",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 417
   },
   {
    "snapshot_date": "2026-12-11",
@@ -3062,49 +3092,14 @@
    "open_roles": 73
   },
   {
-   "snapshot_date": "2026-12-11",
-   "job_family": "Design",
-   "open_roles": 247
-  },
-  {
-   "snapshot_date": "2026-12-11",
-   "job_family": "Software Engineering",
-   "open_roles": 2880
-  },
-  {
-   "snapshot_date": "2026-12-11",
-   "job_family": "Data",
-   "open_roles": 167
-  },
-  {
    "snapshot_date": "2026-12-12",
-   "job_family": "Design",
-   "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-12",
-   "job_family": "Software Engineering",
-   "open_roles": 2878
+   "job_family": "Sales",
+   "open_roles": 1470
   },
   {
    "snapshot_date": "2026-12-12",
    "job_family": "Data",
    "open_roles": 168
-  },
-  {
-   "snapshot_date": "2026-12-12",
-   "job_family": "Product",
-   "open_roles": 326
-  },
-  {
-   "snapshot_date": "2026-12-12",
-   "job_family": "Marketing",
-   "open_roles": 509
-  },
-  {
-   "snapshot_date": "2026-12-12",
-   "job_family": "Sales",
-   "open_roles": 1470
   },
   {
    "snapshot_date": "2026-12-12",
@@ -3123,6 +3118,11 @@
   },
   {
    "snapshot_date": "2026-12-12",
+   "job_family": "Marketing",
+   "open_roles": 509
+  },
+  {
+   "snapshot_date": "2026-12-12",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 414
   },
@@ -3137,19 +3137,19 @@
    "open_roles": 250
   },
   {
-   "snapshot_date": "2026-12-13",
-   "job_family": "Marketing",
-   "open_roles": 511
+   "snapshot_date": "2026-12-12",
+   "job_family": "Product",
+   "open_roles": 326
   },
   {
-   "snapshot_date": "2026-12-13",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 412
+   "snapshot_date": "2026-12-12",
+   "job_family": "Design",
+   "open_roles": 246
   },
   {
-   "snapshot_date": "2026-12-13",
-   "job_family": "Operations & other",
-   "open_roles": 3459
+   "snapshot_date": "2026-12-12",
+   "job_family": "Software Engineering",
+   "open_roles": 2878
   },
   {
    "snapshot_date": "2026-12-13",
@@ -3183,6 +3183,21 @@
   },
   {
    "snapshot_date": "2026-12-13",
+   "job_family": "Marketing",
+   "open_roles": 511
+  },
+  {
+   "snapshot_date": "2026-12-13",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 412
+  },
+  {
+   "snapshot_date": "2026-12-13",
+   "job_family": "Software Engineering",
+   "open_roles": 2879
+  },
+  {
+   "snapshot_date": "2026-12-13",
    "job_family": "Data",
    "open_roles": 168
   },
@@ -3193,28 +3208,43 @@
   },
   {
    "snapshot_date": "2026-12-13",
+   "job_family": "Operations & other",
+   "open_roles": 3459
+  },
+  {
+   "snapshot_date": "2026-12-14",
+   "job_family": "Customer Success",
+   "open_roles": 311
+  },
+  {
+   "snapshot_date": "2026-12-14",
    "job_family": "Software Engineering",
-   "open_roles": 2879
+   "open_roles": 2878
   },
   {
    "snapshot_date": "2026-12-14",
-   "job_family": "Marketing",
-   "open_roles": 512
+   "job_family": "Data",
+   "open_roles": 168
   },
   {
    "snapshot_date": "2026-12-14",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 412
-  },
-  {
-   "snapshot_date": "2026-12-14",
-   "job_family": "Design",
-   "open_roles": 246
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 75
   },
   {
    "snapshot_date": "2026-12-14",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 250
+  },
+  {
+   "snapshot_date": "2026-12-14",
+   "job_family": "Product",
+   "open_roles": 326
+  },
+  {
+   "snapshot_date": "2026-12-14",
+   "job_family": "Marketing",
+   "open_roles": 512
   },
   {
    "snapshot_date": "2026-12-14",
@@ -3233,28 +3263,18 @@
   },
   {
    "snapshot_date": "2026-12-14",
-   "job_family": "Customer Success",
-   "open_roles": 311
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 412
   },
   {
    "snapshot_date": "2026-12-14",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 75
+   "job_family": "Design",
+   "open_roles": 246
   },
   {
-   "snapshot_date": "2026-12-14",
-   "job_family": "Software Engineering",
-   "open_roles": 2878
-  },
-  {
-   "snapshot_date": "2026-12-14",
-   "job_family": "Data",
-   "open_roles": 168
-  },
-  {
-   "snapshot_date": "2026-12-14",
-   "job_family": "Product",
-   "open_roles": 326
+   "snapshot_date": "2026-12-15",
+   "job_family": "Sales",
+   "open_roles": 1467
   },
   {
    "snapshot_date": "2026-12-15",
@@ -3265,11 +3285,6 @@
    "snapshot_date": "2026-12-15",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 416
-  },
-  {
-   "snapshot_date": "2026-12-15",
-   "job_family": "Sales",
-   "open_roles": 1467
   },
   {
    "snapshot_date": "2026-12-15",
@@ -3303,11 +3318,6 @@
   },
   {
    "snapshot_date": "2026-12-15",
-   "job_family": "Data",
-   "open_roles": 165
-  },
-  {
-   "snapshot_date": "2026-12-15",
    "job_family": "Software Engineering",
    "open_roles": 2872
   },
@@ -3317,24 +3327,19 @@
    "open_roles": 240
   },
   {
-   "snapshot_date": "2026-12-16",
-   "job_family": "Software Engineering",
-   "open_roles": 2853
-  },
-  {
-   "snapshot_date": "2026-12-16",
+   "snapshot_date": "2026-12-15",
    "job_family": "Data",
-   "open_roles": 164
-  },
-  {
-   "snapshot_date": "2026-12-16",
-   "job_family": "Design",
-   "open_roles": 241
+   "open_roles": 165
   },
   {
    "snapshot_date": "2026-12-16",
    "job_family": "Sales",
    "open_roles": 1470
+  },
+  {
+   "snapshot_date": "2026-12-16",
+   "job_family": "Software Engineering",
+   "open_roles": 2853
   },
   {
    "snapshot_date": "2026-12-16",
@@ -3377,29 +3382,14 @@
    "open_roles": 316
   },
   {
-   "snapshot_date": "2026-12-17",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 421
+   "snapshot_date": "2026-12-16",
+   "job_family": "Data",
+   "open_roles": 164
   },
   {
-   "snapshot_date": "2026-12-17",
-   "job_family": "Marketing",
-   "open_roles": 511
-  },
-  {
-   "snapshot_date": "2026-12-17",
-   "job_family": "Operations & other",
-   "open_roles": 3448
-  },
-  {
-   "snapshot_date": "2026-12-17",
-   "job_family": "AI & ML",
-   "open_roles": 808
-  },
-  {
-   "snapshot_date": "2026-12-17",
-   "job_family": "Sales",
-   "open_roles": 1463
+   "snapshot_date": "2026-12-16",
+   "job_family": "Design",
+   "open_roles": 241
   },
   {
    "snapshot_date": "2026-12-17",
@@ -3437,14 +3427,44 @@
    "open_roles": 243
   },
   {
-   "snapshot_date": "2026-12-18",
+   "snapshot_date": "2026-12-17",
    "job_family": "Marketing",
-   "open_roles": 509
+   "open_roles": 511
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 421
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "job_family": "Operations & other",
+   "open_roles": 3448
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "job_family": "AI & ML",
+   "open_roles": 808
+  },
+  {
+   "snapshot_date": "2026-12-17",
+   "job_family": "Sales",
+   "open_roles": 1463
   },
   {
    "snapshot_date": "2026-12-18",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 424
+   "job_family": "Software Engineering",
+   "open_roles": 2839
+  },
+  {
+   "snapshot_date": "2026-12-18",
+   "job_family": "Design",
+   "open_roles": 246
+  },
+  {
+   "snapshot_date": "2026-12-18",
+   "job_family": "Data",
+   "open_roles": 163
   },
   {
    "snapshot_date": "2026-12-18",
@@ -3473,6 +3493,16 @@
   },
   {
    "snapshot_date": "2026-12-18",
+   "job_family": "Marketing",
+   "open_roles": 509
+  },
+  {
+   "snapshot_date": "2026-12-18",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 424
+  },
+  {
+   "snapshot_date": "2026-12-18",
    "job_family": "AI & ML",
    "open_roles": 811
   },
@@ -3480,46 +3510,6 @@
    "snapshot_date": "2026-12-18",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 75
-  },
-  {
-   "snapshot_date": "2026-12-18",
-   "job_family": "Software Engineering",
-   "open_roles": 2839
-  },
-  {
-   "snapshot_date": "2026-12-18",
-   "job_family": "Design",
-   "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-18",
-   "job_family": "Data",
-   "open_roles": 163
-  },
-  {
-   "snapshot_date": "2026-12-19",
-   "job_family": "Data",
-   "open_roles": 162
-  },
-  {
-   "snapshot_date": "2026-12-19",
-   "job_family": "Software Engineering",
-   "open_roles": 2836
-  },
-  {
-   "snapshot_date": "2026-12-19",
-   "job_family": "Design",
-   "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-19",
-   "job_family": "Marketing",
-   "open_roles": 511
-  },
-  {
-   "snapshot_date": "2026-12-19",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 424
   },
   {
    "snapshot_date": "2026-12-19",
@@ -3543,6 +3533,16 @@
   },
   {
    "snapshot_date": "2026-12-19",
+   "job_family": "Marketing",
+   "open_roles": 511
+  },
+  {
+   "snapshot_date": "2026-12-19",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 424
+  },
+  {
+   "snapshot_date": "2026-12-19",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 78
   },
@@ -3557,14 +3557,19 @@
    "open_roles": 306
   },
   {
-   "snapshot_date": "2026-12-20",
+   "snapshot_date": "2026-12-19",
    "job_family": "Data",
    "open_roles": 162
   },
   {
-   "snapshot_date": "2026-12-20",
+   "snapshot_date": "2026-12-19",
+   "job_family": "Software Engineering",
+   "open_roles": 2836
+  },
+  {
+   "snapshot_date": "2026-12-19",
    "job_family": "Design",
-   "open_roles": 244
+   "open_roles": 246
   },
   {
    "snapshot_date": "2026-12-20",
@@ -3573,13 +3578,13 @@
   },
   {
    "snapshot_date": "2026-12-20",
-   "job_family": "Marketing",
-   "open_roles": 511
+   "job_family": "Design",
+   "open_roles": 244
   },
   {
    "snapshot_date": "2026-12-20",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 424
+   "job_family": "Data",
+   "open_roles": 162
   },
   {
    "snapshot_date": "2026-12-20",
@@ -3603,8 +3608,18 @@
   },
   {
    "snapshot_date": "2026-12-20",
+   "job_family": "Marketing",
+   "open_roles": 511
+  },
+  {
+   "snapshot_date": "2026-12-20",
    "job_family": "Product",
    "open_roles": 305
+  },
+  {
+   "snapshot_date": "2026-12-20",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 424
   },
   {
    "snapshot_date": "2026-12-20",
@@ -3615,6 +3630,21 @@
    "snapshot_date": "2026-12-20",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 78
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "job_family": "Data",
+   "open_roles": 157
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "job_family": "Software Engineering",
+   "open_roles": 2825
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "job_family": "Sales",
+   "open_roles": 1441
   },
   {
    "snapshot_date": "2026-12-21",
@@ -3633,8 +3663,18 @@
   },
   {
    "snapshot_date": "2026-12-21",
+   "job_family": "Marketing",
+   "open_roles": 512
+  },
+  {
+   "snapshot_date": "2026-12-21",
    "job_family": "GTM Engineering & RevOps",
    "open_roles": 79
+  },
+  {
+   "snapshot_date": "2026-12-21",
+   "job_family": "Design",
+   "open_roles": 245
   },
   {
    "snapshot_date": "2026-12-21",
@@ -3648,53 +3688,33 @@
   },
   {
    "snapshot_date": "2026-12-21",
-   "job_family": "Sales",
-   "open_roles": 1441
-  },
-  {
-   "snapshot_date": "2026-12-21",
-   "job_family": "Marketing",
-   "open_roles": 512
-  },
-  {
-   "snapshot_date": "2026-12-21",
    "job_family": "Solutions & Sales Engineering",
    "open_roles": 422
   },
   {
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-22",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 418
+  },
+  {
+   "snapshot_date": "2026-12-22",
    "job_family": "Software Engineering",
-   "open_roles": 2825
-  },
-  {
-   "snapshot_date": "2026-12-21",
-   "job_family": "Design",
-   "open_roles": 245
-  },
-  {
-   "snapshot_date": "2026-12-21",
-   "job_family": "Data",
-   "open_roles": 157
-  },
-  {
-   "snapshot_date": "2026-12-22",
-   "job_family": "Sales",
-   "open_roles": 1428
-  },
-  {
-   "snapshot_date": "2026-12-22",
-   "job_family": "Operations & other",
-   "open_roles": 3367
-  },
-  {
-   "snapshot_date": "2026-12-22",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 240
+   "open_roles": 2821
   },
   {
    "snapshot_date": "2026-12-22",
    "job_family": "Customer Success",
    "open_roles": 312
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "job_family": "Design",
+   "open_roles": 242
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "job_family": "Data",
+   "open_roles": 160
   },
   {
    "snapshot_date": "2026-12-22",
@@ -3713,8 +3733,18 @@
   },
   {
    "snapshot_date": "2026-12-22",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 418
+   "job_family": "Sales",
+   "open_roles": 1428
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "job_family": "Operations & other",
+   "open_roles": 3367
+  },
+  {
+   "snapshot_date": "2026-12-22",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 240
   },
   {
    "snapshot_date": "2026-12-22",
@@ -3722,19 +3752,49 @@
    "open_roles": 515
   },
   {
-   "snapshot_date": "2026-12-22",
+   "snapshot_date": "2026-12-23",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 421
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "Operations & other",
+   "open_roles": 3352
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "Marketing",
+   "open_roles": 510
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 246
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "AI & ML",
+   "open_roles": 810
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "Sales",
+   "open_roles": 1419
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 79
+  },
+  {
+   "snapshot_date": "2026-12-23",
+   "job_family": "Customer Success",
+   "open_roles": 312
+  },
+  {
+   "snapshot_date": "2026-12-23",
    "job_family": "Software Engineering",
-   "open_roles": 2821
-  },
-  {
-   "snapshot_date": "2026-12-22",
-   "job_family": "Design",
-   "open_roles": 242
-  },
-  {
-   "snapshot_date": "2026-12-22",
-   "job_family": "Data",
-   "open_roles": 160
+   "open_roles": 2832
   },
   {
    "snapshot_date": "2026-12-23",
@@ -3748,63 +3808,23 @@
   },
   {
    "snapshot_date": "2026-12-23",
-   "job_family": "Software Engineering",
-   "open_roles": 2832
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Sales",
-   "open_roles": 1419
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 421
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Marketing",
-   "open_roles": 510
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Customer Success",
-   "open_roles": 312
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "GTM Engineering & RevOps",
-   "open_roles": 79
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Operations & other",
-   "open_roles": 3352
-  },
-  {
-   "snapshot_date": "2026-12-23",
    "job_family": "Product",
    "open_roles": 285
   },
   {
-   "snapshot_date": "2026-12-23",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-23",
-   "job_family": "AI & ML",
-   "open_roles": 810
+   "snapshot_date": "2026-12-24",
+   "job_family": "Data",
+   "open_roles": 160
   },
   {
    "snapshot_date": "2026-12-24",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 426
+   "job_family": "Software Engineering",
+   "open_roles": 2836
   },
   {
    "snapshot_date": "2026-12-24",
-   "job_family": "Marketing",
-   "open_roles": 510
+   "job_family": "Design",
+   "open_roles": 239
   },
   {
    "snapshot_date": "2026-12-24",
@@ -3843,33 +3863,13 @@
   },
   {
    "snapshot_date": "2026-12-24",
-   "job_family": "Data",
-   "open_roles": 160
+   "job_family": "Marketing",
+   "open_roles": 510
   },
   {
    "snapshot_date": "2026-12-24",
-   "job_family": "Software Engineering",
-   "open_roles": 2836
-  },
-  {
-   "snapshot_date": "2026-12-24",
-   "job_family": "Design",
-   "open_roles": 239
-  },
-  {
-   "snapshot_date": "2026-12-25",
-   "job_family": "Sales",
-   "open_roles": 1418
-  },
-  {
-   "snapshot_date": "2026-12-25",
-   "job_family": "Customer Success",
-   "open_roles": 312
-  },
-  {
-   "snapshot_date": "2026-12-25",
-   "job_family": "Operations & other",
-   "open_roles": 3328
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 426
   },
   {
    "snapshot_date": "2026-12-25",
@@ -3903,18 +3903,38 @@
   },
   {
    "snapshot_date": "2026-12-25",
-   "job_family": "Software Engineering",
-   "open_roles": 2837
-  },
-  {
-   "snapshot_date": "2026-12-25",
    "job_family": "Data",
    "open_roles": 160
   },
   {
    "snapshot_date": "2026-12-25",
+   "job_family": "Software Engineering",
+   "open_roles": 2837
+  },
+  {
+   "snapshot_date": "2026-12-25",
    "job_family": "Design",
    "open_roles": 239
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "job_family": "Sales",
+   "open_roles": 1418
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "job_family": "Customer Success",
+   "open_roles": 312
+  },
+  {
+   "snapshot_date": "2026-12-25",
+   "job_family": "Operations & other",
+   "open_roles": 3328
+  },
+  {
+   "snapshot_date": "2026-12-26",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 425
   },
   {
    "snapshot_date": "2026-12-26",
@@ -3953,16 +3973,6 @@
   },
   {
    "snapshot_date": "2026-12-26",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 425
-  },
-  {
-   "snapshot_date": "2026-12-26",
-   "job_family": "Marketing",
-   "open_roles": 513
-  },
-  {
-   "snapshot_date": "2026-12-26",
    "job_family": "Data",
    "open_roles": 160
   },
@@ -3977,24 +3987,9 @@
    "open_roles": 238
   },
   {
-   "snapshot_date": "2026-12-27",
+   "snapshot_date": "2026-12-26",
    "job_family": "Marketing",
-   "open_roles": 512
-  },
-  {
-   "snapshot_date": "2026-12-27",
-   "job_family": "Solutions & Sales Engineering",
-   "open_roles": 425
-  },
-  {
-   "snapshot_date": "2026-12-27",
-   "job_family": "Sales",
-   "open_roles": 1417
-  },
-  {
-   "snapshot_date": "2026-12-27",
-   "job_family": "AI & ML",
-   "open_roles": 815
+   "open_roles": 513
   },
   {
    "snapshot_date": "2026-12-27",
@@ -4013,18 +4008,13 @@
   },
   {
    "snapshot_date": "2026-12-27",
-   "job_family": "Forward Deployed Engineering",
-   "open_roles": 246
-  },
-  {
-   "snapshot_date": "2026-12-27",
-   "job_family": "Product",
-   "open_roles": 286
-  },
-  {
-   "snapshot_date": "2026-12-27",
    "job_family": "Data",
    "open_roles": 160
+  },
+  {
+   "snapshot_date": "2026-12-27",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 246
   },
   {
    "snapshot_date": "2026-12-27",
@@ -4037,29 +4027,29 @@
    "open_roles": 238
   },
   {
-   "snapshot_date": "2026-12-28",
-   "job_family": "Data",
-   "open_roles": 160
-  },
-  {
-   "snapshot_date": "2026-12-28",
-   "job_family": "Software Engineering",
-   "open_roles": 2832
-  },
-  {
-   "snapshot_date": "2026-12-28",
-   "job_family": "Design",
-   "open_roles": 237
-  },
-  {
-   "snapshot_date": "2026-12-28",
+   "snapshot_date": "2026-12-27",
    "job_family": "Marketing",
-   "open_roles": 514
+   "open_roles": 512
   },
   {
-   "snapshot_date": "2026-12-28",
+   "snapshot_date": "2026-12-27",
    "job_family": "Solutions & Sales Engineering",
-   "open_roles": 423
+   "open_roles": 425
+  },
+  {
+   "snapshot_date": "2026-12-27",
+   "job_family": "Product",
+   "open_roles": 286
+  },
+  {
+   "snapshot_date": "2026-12-27",
+   "job_family": "Sales",
+   "open_roles": 1417
+  },
+  {
+   "snapshot_date": "2026-12-27",
+   "job_family": "AI & ML",
+   "open_roles": 815
   },
   {
    "snapshot_date": "2026-12-28",
@@ -4070,6 +4060,16 @@
    "snapshot_date": "2026-12-28",
    "job_family": "AI & ML",
    "open_roles": 814
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "job_family": "Marketing",
+   "open_roles": 514
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 423
   },
   {
    "snapshot_date": "2026-12-28",
@@ -4088,6 +4088,21 @@
   },
   {
    "snapshot_date": "2026-12-28",
+   "job_family": "Data",
+   "open_roles": 160
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "job_family": "Software Engineering",
+   "open_roles": 2832
+  },
+  {
+   "snapshot_date": "2026-12-28",
+   "job_family": "Design",
+   "open_roles": 237
+  },
+  {
+   "snapshot_date": "2026-12-28",
    "job_family": "Forward Deployed Engineering",
    "open_roles": 237
   },
@@ -4095,6 +4110,66 @@
    "snapshot_date": "2026-12-28",
    "job_family": "Product",
    "open_roles": 283
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Marketing",
+   "open_roles": 512
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Solutions & Sales Engineering",
+   "open_roles": 421
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Data",
+   "open_roles": 158
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "AI & ML",
+   "open_roles": 814
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Software Engineering",
+   "open_roles": 2828
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Design",
+   "open_roles": 237
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Operations & other",
+   "open_roles": 3329
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Customer Success",
+   "open_roles": 310
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "GTM Engineering & RevOps",
+   "open_roles": 83
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Forward Deployed Engineering",
+   "open_roles": 240
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Product",
+   "open_roles": 282
+  },
+  {
+   "snapshot_date": "2026-12-29",
+   "job_family": "Sales",
+   "open_roles": 1405
   }
  ],
  "fastest": [
@@ -4102,7 +4177,7 @@
    "company": "Anthropic",
    "yc_batch": null,
    "visa_sponsor": false,
-   "open_roles": 738,
+   "open_roles": 737,
    "new_roles_30d": 235
   },
   {
@@ -4116,36 +4191,36 @@
    "company": "Cloudflare",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 536,
-   "new_roles_30d": 155
+   "open_roles": 534,
+   "new_roles_30d": 156
   },
   {
    "company": "MongoDB",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 436,
+   "open_roles": 432,
    "new_roles_30d": 146
   },
   {
    "company": "Stripe",
    "yc_batch": "S09",
    "visa_sponsor": true,
-   "open_roles": 721,
-   "new_roles_30d": 144
+   "open_roles": 720,
+   "new_roles_30d": 145
+  },
+  {
+   "company": "Robinhood",
+   "yc_batch": null,
+   "visa_sponsor": false,
+   "open_roles": 215,
+   "new_roles_30d": 112
   },
   {
    "company": "Harvey",
    "yc_batch": null,
    "visa_sponsor": false,
    "open_roles": 324,
-   "new_roles_30d": 111
-  },
-  {
-   "company": "Robinhood",
-   "yc_batch": null,
-   "visa_sponsor": false,
-   "open_roles": 214,
-   "new_roles_30d": 111
+   "new_roles_30d": 110
   },
   {
    "company": "GitLab",
@@ -4165,22 +4240,29 @@
    "company": "Elastic",
    "yc_batch": null,
    "visa_sponsor": false,
-   "open_roles": 311,
-   "new_roles_30d": 105
+   "open_roles": 298,
+   "new_roles_30d": 100
   },
   {
    "company": "Databricks",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 701,
-   "new_roles_30d": 101
+   "open_roles": 689,
+   "new_roles_30d": 99
   },
   {
    "company": "Datadog",
    "yc_batch": null,
    "visa_sponsor": true,
    "open_roles": 374,
-   "new_roles_30d": 97
+   "new_roles_30d": 96
+  },
+  {
+   "company": "Okta",
+   "yc_batch": null,
+   "visa_sponsor": false,
+   "open_roles": 309,
+   "new_roles_30d": 94
   },
   {
    "company": "Cognition",
@@ -4190,18 +4272,18 @@
    "new_roles_30d": 94
   },
   {
-   "company": "Okta",
-   "yc_batch": null,
-   "visa_sponsor": false,
-   "open_roles": 309,
-   "new_roles_30d": 93
-  },
-  {
    "company": "Legora",
    "yc_batch": "W24",
    "visa_sponsor": false,
-   "open_roles": 324,
-   "new_roles_30d": 77
+   "open_roles": 323,
+   "new_roles_30d": 79
+  },
+  {
+   "company": "Intercom",
+   "yc_batch": null,
+   "visa_sponsor": true,
+   "open_roles": 187,
+   "new_roles_30d": 72
   },
   {
    "company": "Flexport",
@@ -4211,6 +4293,13 @@
    "new_roles_30d": 68
   },
   {
+   "company": "Affirm",
+   "yc_batch": null,
+   "visa_sponsor": true,
+   "open_roles": 199,
+   "new_roles_30d": 58
+  },
+  {
    "company": "Fivetran",
    "yc_batch": null,
    "visa_sponsor": true,
@@ -4218,24 +4307,17 @@
    "new_roles_30d": 57
   },
   {
-   "company": "Affirm",
-   "yc_batch": null,
-   "visa_sponsor": true,
-   "open_roles": 197,
-   "new_roles_30d": 56
-  },
-  {
-   "company": "Intercom",
-   "yc_batch": null,
-   "visa_sponsor": true,
-   "open_roles": 171,
-   "new_roles_30d": 56
-  },
-  {
    "company": "Cohere",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 141,
+   "open_roles": 140,
+   "new_roles_30d": 56
+  },
+  {
+   "company": "Finni Health",
+   "yc_batch": "W23",
+   "visa_sponsor": false,
+   "open_roles": 126,
    "new_roles_30d": 56
   },
   {
@@ -4249,15 +4331,8 @@
    "company": "Samsara",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 319,
+   "open_roles": 314,
    "new_roles_30d": 48
-  },
-  {
-   "company": "Finni Health",
-   "yc_batch": "W23",
-   "visa_sponsor": false,
-   "open_roles": 120,
-   "new_roles_30d": 47
   },
   {
    "company": "Asana",
@@ -4270,8 +4345,8 @@
    "company": "Coinbase",
    "yc_batch": null,
    "visa_sponsor": true,
-   "open_roles": 213,
-   "new_roles_30d": 44
+   "open_roles": 211,
+   "new_roles_30d": 43
   }
  ]
 }
